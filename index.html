@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Souma Cosmétique Bio</title>
+<meta name="description" content="Souma Cosmétique Bio. Shampoings, masques, s&eacute;rums, soins du visage et parfums &agrave; Ksibet el M&eacute;diouni, Monastir. Commande sur WhatsApp.">
+<meta name="theme-color" content="#f8f8ec">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Souma Cosmétique Bio">
+<meta property="og:description" content="Posez vos questions et commandez directement sur WhatsApp.">
+<meta property="og:image" content="https://soumabio.mooo.com/img/share.png">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--cream:#f8f8ec;--ink:#26351f;--deep:#234a30;--leaf:#5d8237;--lime:#a3ad3f;--gold:#d9b864;--bronze:#80601f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--cream);color:var(--ink);font:500 17px/1.6 Montserrat,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2{font-family:"Gilda Display",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(38px,5.2vw,68px)}
+h2{font-size:clamp(32px,4vw,48px)}
+p{margin:0;max-width:56ch}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+.wrap{width:min(1240px,100% - max(10vw,40px));margin-inline:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+nav{display:flex;align-items:center;gap:8px 28px;padding-block:18px;position:relative;z-index:2}
+nav .brand{margin-right:auto;display:flex;align-items:center;gap:10px;text-decoration:none;font:400 24px/1 "Gilda Display",Georgia,serif}
+nav .brand img{height:44px;width:auto}
+nav a:not(.brand){text-decoration:none;padding-block:10px;font-size:16px}
+nav a:not(.brand):hover{text-decoration:underline;text-underline-offset:5px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 26px;border:0;border-radius:26px 26px 26px 4px;background:var(--deep);color:var(--cream);font:600 16px/1.3 Montserrat,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}
+.btn:hover{background:#17351f}
+.btn svg{width:22px;height:22px;flex:none}
+
+.hero{position:relative;overflow:hidden;padding-bottom:clamp(150px,19vw,290px)}
+.hero .grid{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:32px;padding-top:clamp(12px,2vw,32px);position:relative;z-index:1}
+.hero p{margin:22px 0 32px;font-size:clamp(17px,1.5vw,20px)}
+.hero .mark{width:min(100%,400px,52vh);height:auto;margin-inline:auto}
+.garden{position:absolute;left:50%;bottom:-4px;transform:translateX(-50%);width:max(100%,900px);max-width:none;height:auto}
+
+.order{background:var(--deep);color:var(--cream);padding-block:clamp(40px,6vw,88px)}
+.order .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(32px,6vw,96px);align-items:start}
+.order ol{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:20px}
+.order li{padding-left:34px;position:relative}
+.order li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;background:var(--gold);border-radius:0 100% 0 100%}
+form{background:var(--cream);color:var(--ink);border-radius:36px 36px 36px 6px;padding:clamp(22px,3vw,40px);display:grid;gap:24px}
+fieldset{border:0;margin:0;padding:0}
+legend,.lab{font-weight:600;padding:0;margin-bottom:10px;display:block}
+.chips{display:flex;flex-wrap:wrap;gap:10px}
+.chips label{position:relative;cursor:pointer}
+.chips input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.chips span{display:flex;align-items:center;min-height:44px;padding:8px 18px;border:1.5px solid #7d8a68;border-radius:22px;font-size:16px}
+.chips input:checked+span{background:var(--leaf);background:#4a6b2b;border-color:#4a6b2b;color:#fff}
+.chips input:focus-visible+span{outline:3px solid var(--gold);outline-offset:3px}
+textarea{width:100%;min-height:112px;resize:vertical;padding:14px 16px;border:1.5px solid #7d8a68;border-radius:14px;background:#fff;color:var(--ink);font:500 16px/1.5 Montserrat,"Segoe UI",sans-serif}
+textarea::placeholder{color:#667058}
+
+.produits{background:#fff;padding-block:clamp(28px,4vw,56px) clamp(48px,6vw,88px)}
+.produits .tete{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px}
+.produits .tete nav{padding:0;gap:4px 24px;flex-wrap:wrap}
+.produits .tete nav a{text-decoration:underline;text-underline-offset:5px}
+.rayon{padding-top:clamp(32px,4vw,56px)}
+h3{font:400 clamp(25px,2.6vw,34px)/1.15 "Gilda Display",Georgia,serif;margin:0 0 20px}
+.grille{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 22px}
+article{display:flex;flex-direction:column}
+article img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px 22px 22px 4px;margin-bottom:14px;background:var(--cream)}
+.wide{grid-column:span 2}
+.wide img{aspect-ratio:8/5}
+article ul{list-style:none;margin:8px 0 14px;padding:0;font-size:15px;line-height:1.45}
+article li{padding:7px 0;border-top:1.5px solid #dfe2c8}
+article li b{display:block;font-weight:600}
+.lot{grid-column:span 2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 22px;grid-template-rows:auto auto auto 1fr}
+.lot img{grid-row:1/-1;margin:0}
+.lot button{align-self:end;justify-self:start}
+h4{margin:0;font-weight:600;font-size:17px;line-height:1.3}
+article p{font-size:15px;line-height:1.5;margin:6px 0 14px}
+article p span{display:block;color:var(--bronze);font-weight:600}
+article button{margin-top:auto;align-self:start;min-height:44px;padding:8px 20px;border:1.5px solid var(--deep);border-radius:22px 22px 22px 4px;background:transparent;color:var(--deep);font:600 15px/1.2 Montserrat,"Segoe UI",sans-serif;cursor:pointer}
+article button:hover{background:#e9edd6}
+article button[aria-pressed=true]{background:var(--deep);color:var(--cream)}
+.parfums{background:var(--gold);border-radius:36px 36px 36px 6px;padding:clamp(20px,3vw,40px);justify-content:center}
+.parfums h4{font:400 clamp(26px,3vw,40px)/1.1 "Gilda Display",Georgia,serif}
+.parfums p{font-size:17px;margin:12px 0 20px}
+.parfums button{margin-top:0}
+.parfums button:not([aria-pressed=true]):hover{background:#ecd59a}
+#sel p{font-size:16px}
+#sel ul{list-style:none;margin:0;padding:0}
+#sel li{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:0;border-bottom:1.5px solid #c9ccac}
+#sel li::before{content:none}
+#sel li button{flex:none;min-height:44px;padding:0 4px;border:0;background:none;color:var(--bronze);font:600 15px Montserrat,"Segoe UI",sans-serif;text-decoration:underline;cursor:pointer}
+#barre{position:fixed;z-index:5;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));box-shadow:0 6px 24px #0d211455}
+#barre[hidden],#barre.cache{display:none}
+
+.contact{padding-block:clamp(48px,7vw,104px)}
+
+.lieu{margin-top:10px}
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:clamp(22px,3vw,36px)}
+.links>div{background:#fff;border-radius:28px 28px 28px 4px;padding:clamp(22px,2.6vw,34px);display:flex;flex-wrap:wrap;align-content:flex-start;gap:10px}
+.links>div>*{flex:none}
+.links svg{width:44px;height:44px}
+.links .wa{color:#1fa84a}
+.links h3{width:100%;margin:8px 0 0}
+.links p{width:100%;margin-bottom:10px}
+.links a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600}
+.links a{padding:8px 20px;border:1.5px solid var(--deep);border-radius:22px 22px 22px 4px;color:var(--deep);text-decoration:none}
+.links a:hover{background:var(--deep);color:var(--cream)}
+
+footer{background:var(--deep);color:var(--cream);padding-block:30px;font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
+
+@media(max-width:820px){
+ .links{grid-template-columns:1fr;gap:16px}
+ .grille{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 16px}
+ .order .wrap{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+ .lot{display:flex}
+ .lot img{aspect-ratio:1;object-position:50% 65%;margin-bottom:14px}
+ .lot button{align-self:start}
+ nav a.hide{display:none}
+ .hero .grid{grid-template-columns:1fr;gap:20px}
+ .hero .mark{order:-1;width:min(58%,230px)}
+ .hero p{margin:16px 0 24px}
+ .hero .btn,form .btn{width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.300-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.900-.9 2.200s.9 2.500 1 2.700c.1.200 1.800 2.800 4.500 3.900 1.600.7 2.300.8 3.100.6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200 0-.1-.2-.2-.5-.300Z"/></symbol>
+</svg>
+
+<header class="hero" id="accueil">
+ <nav class="wrap" aria-label="Navigation principale">
+  <a class="brand" href="#accueil"><img src="img/mark.png" alt="" width="39" height="44">Souma</a>
+  <a href="#produits">Produits</a>
+  <a class="hide" href="#commander">Commander</a>
+  <a href="#contact">Contact</a>
+ </nav>
+ <div class="wrap grid">
+  <div>
+   <h1>Souma, votre cosmétique bio</h1>
+   <p>Shampoings, masques, s&eacute;rums, soins du visage et parfums, &agrave; Ksibet el M&eacute;diouni, Monastir.</p>
+   <a class="btn" href="#produits">Voir les produits</a>
+  </div>
+  <img class="mark" src="img/mark.png" width="795" height="893" alt="Logo Souma : une feuille verte, une vrille et un profil de femme doré">
+ </div>
+ <svg class="garden" viewBox="0 0 1440 330" aria-hidden="true">
+  <defs>
+   <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9c266"/><stop offset="1" stop-color="#8ba145"/></linearGradient>
+   <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fa03c"/><stop offset="1" stop-color="#4c7336"/></linearGradient>
+   <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f7a3a"/><stop offset="1" stop-color="#234a30"/></linearGradient>
+   <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e3c77c"/><stop offset="1" stop-color="#a67c33"/></linearGradient>
+   <!-- feuille : base en (0,0), pointe vers le haut ; moitié ombrée + nervure claire -->
+   <g id="lf"><path d="M0 0C-62-50-66-140 0-230 66-140 62-50 0 0Z"/><path d="M0 0C62-50 66-140 0-230 14-150 12-70 0 0Z" fill="#12301d" opacity=".2"/><path d="M0 6C-3-60 0-120 0-196 5-120 5-60 3 6Z" fill="#f8f8ec" opacity=".85"/></g>
+   <path id="curl" d="M0 0C-14-80 0-150 52-168 98-182 132-142 112-108 98-84 62-92 66-118" fill="none" stroke-width="13" stroke-linecap="round"/>
+  </defs>
+  <g fill="url(#g1)" opacity=".55">
+   <use href="#lf" transform="translate(150 330) rotate(18) scale(1.15)"/><use href="#lf" transform="translate(420 340) rotate(-22) scale(.9)"/>
+   <use href="#lf" transform="translate(760 350) rotate(12) scale(.85)"/><use href="#lf" transform="translate(1040 345) rotate(-16) scale(1)"/><use href="#lf" transform="translate(1330 330) rotate(-6) scale(1.2)"/>
+  </g>
+  <use href="#curl" stroke="#6f8f3b" transform="translate(560 320) scale(.95)"/>
+  <use href="#curl" stroke="#c39a4a" transform="translate(1235 320) scale(-1 1)"/>
+  <g fill="url(#g2)">
+   <use href="#lf" transform="translate(40 335) rotate(-14) scale(1.2)"/><use href="#lf" transform="translate(300 335) rotate(24) scale(.95)"/>
+   <use href="#lf" transform="translate(880 340) rotate(-30) scale(.95)"/><use href="#lf" transform="translate(1290 340) rotate(26) scale(1.05)"/>
+  </g>
+  <g fill="url(#g4)"><use href="#lf" transform="translate(470 335) rotate(8) scale(.72)"/><use href="#lf" transform="translate(985 335) rotate(22) scale(.78)"/></g>
+  <g fill="url(#g3)">
+   <use href="#lf" transform="translate(190 335) rotate(-34) scale(.9)"/><use href="#lf" transform="translate(690 340) rotate(-20) scale(.78)"/>
+   <use href="#lf" transform="translate(1130 340) rotate(-8) scale(.82)"/><use href="#lf" transform="translate(1425 335) rotate(-20) scale(1.05)"/>
+  </g>
+  <path d="M0 292C240 250 430 312 720 296S1190 250 1440 288V331H0Z" fill="#fff"/>
+ </svg>
+</header>
+
+<main>
+<section class="produits" id="produits">
+ <div class="wrap">
+  <div class="tete">
+   <h2>Les produits Souma</h2>
+   <nav aria-label="Rayons"><a href="#packs">Packs</a><a href="#cheveux">Cheveux</a><a href="#visage">Visage</a><a href="#corps">Corps</a></nav>
+  </div>
+  <div id="rayons"></div>
+  <noscript><p>Contactez-nous sur WhatsApp au 95 311 958 pour voir nos produits.</p></noscript>
+ </div>
+</section>
+<section class="order" id="commander">
+ <div class="wrap">
+  <div>
+   <h2>Commander, c’est une simple conversation</h2>
+   <ol>
+    <li>Ajoutez les produits qui vous plaisent, ou posez simplement votre question.</li>
+    <li>WhatsApp s’ouvre avec votre message déjà écrit. Vous n’avez plus qu’à l’envoyer.</li>
+    <li>Nous vous répondons pour vous conseiller et convenir de la commande avec vous.</li>
+   </ol>
+  </div>
+  <form id="f">
+   <div><span class="lab">Ma sélection</span><div id="sel" aria-live="polite"></div></div>
+   <div>
+    <label class="lab" for="msg">Votre message</label>
+    <textarea id="msg" placeholder="Votre question ou le produit qui vous intéresse"></textarea>
+   </div>
+   <fieldset>
+    <legend>Envoyer au</legend>
+    <div class="chips">
+     <label><input type="radio" name="tel" value="21695311958" checked><span>95 311 958</span></label>
+     <label><input type="radio" name="tel" value="21693802554"><span>93 802 554</span></label>
+    </div>
+   </fieldset>
+   <button class="btn" type="submit"><svg aria-hidden="true"><use href="#wa"/></svg>Ouvrir WhatsApp</button>
+  </form>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <h2>Retrouvez-nous</h2>
+  <p class="lieu">Ksibet el M&eacute;diouni, Monastir</p>
+  <div class="links">
+   <div>
+    <svg viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f9b233"/><stop offset=".5" stop-color="#e1306c"/><stop offset="1" stop-color="#6a35d9"/></linearGradient></defs><g fill="none" stroke="url(#ig)" stroke-width="4"><rect x="4" y="4" width="36" height="36" rx="11"/><circle cx="22" cy="22" r="8.500"/></g><circle cx="32" cy="12" r="2.500" fill="#b832a8"/></svg>
+    <h3>Instagram</h3>
+    <p>scosm_etiquebio</p>
+    <a href="https://www.instagram.com/scosm_etiquebio/" target="_blank" rel="noopener">Voir le profil</a>
+   </div>
+   <div>
+    <svg class="wa" aria-hidden="true"><use href="#wa"/></svg>
+    <h3>WhatsApp</h3>
+    <p>Deux num&eacute;ros, au choix</p>
+    <a href="https://wa.me/21695311958" target="_blank" rel="noopener">95 311 958</a>
+    <a href="https://wa.me/21693802554" target="_blank" rel="noopener">93 802 554</a>
+   </div>
+   <div>
+    <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#0866ff"/><path fill="#fff" d="M24.500 42V27h5l1-6h-6v-3.500c0-2 .8-3.200 3.300-3.200h2.900V9.200c-.8-.1-2.200-.3-3.900-.3-4.800 0-7.800 2.600-7.800 7.700V21h-5v6h5v15Z"/></svg>
+    <h3>Facebook</h3>
+    <p>s.cosm&eacute;tique bio</p>
+    <a href="https://www.facebook.com/profile.php?id=61557379384380" target="_blank" rel="noopener">Voir la page</a>
+   </div>
+  </div>
+ </div>
+</section>
+</main>
+
+<a class="btn" id="barre" href="#commander" hidden></a>
+
+<footer><div class="wrap"><span>© <span id="y">2026</span> Souma Cosmétique Bio, Ksibet el M&eacute;diouni, Monastir</span><a href="#accueil">Retour en haut</a></div></footer>
+
+<script src="app.js"></script>
+</body>
+</html>
