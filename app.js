@@ -8,13 +8,15 @@ function lire() {
   let v = {};
   try { v = JSON.parse(localStorage.getItem('panier')) || {}; } catch (e) { return; }
   panier = {};
-  for (const [k, q] of Object.entries(v)) if (Object.hasOwn(PRODUITS, k.split('|')[0]) && q >= 1) panier[k] = Math.min(99, Math.floor(q));
+  const anciens = { 'gloss-et-baume-a-levres|Gloss': 'gloss', 'gloss-et-baume-a-levres|Baume à lèvres': 'baume-a-levres' }; // paniers d'avant la separation
+  for (const [c, q] of Object.entries(v)) { const k = anciens[c] || c; if (Object.hasOwn(PRODUITS, k.split('|')[0]) && q >= 1) panier[k] = Math.min(99, (panier[k] || 0) + Math.floor(q)); }
 }
 function garder() { try { localStorage.setItem('panier', JSON.stringify(panier)); } catch (e) {} afficher(); }
 function total() {
   const n = {};
   for (const [k, q] of Object.entries(panier)) { const s = k.split('|')[0]; n[s] = (n[s] || 0) + q; }
-  return Object.entries(n).reduce((t, [s, q]) => { const x = PRODUITS[s]; return t + (x.d ? Math.floor(q / 2) * x.d + (q % 2) * x.p : q * x.p); }, 0);
+  return Object.entries(n).reduce((t, [s, q]) => { const x = PRODUITS[s]; return t + (x.d ? Math.floor(q / 2) * x.d + (q % 2) * x.p : q * x.p); }, 0)
+    - Math.min(n.gloss || 0, n['baume-a-levres'] || 0) * 5; // un gloss + un baume : 15 dt les deux
 }
 const nom = k => { const [s, c] = k.split('|'); return PRODUITS[s].n + (c ? ' (' + c + ')' : ''); };
 function ligne(k) {
