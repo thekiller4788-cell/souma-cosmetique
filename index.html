@@ -4,156 +4,477 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Souma Cosmétique Bio</title>
-<meta name="description" content="Souma Cosmétique Bio. Shampoings, masques, s&eacute;rums, soins du visage et parfums &agrave; Ksibet el M&eacute;diouni, Monastir. Commande sur WhatsApp.">
+<meta name="description" content="Shampoings, masques, sérums, soins du visage et parfums à Ksibet el Médiouni, Monastir. Commande sur WhatsApp.">
 <meta name="theme-color" content="#f8f8ec">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Souma Cosmétique Bio">
-<meta property="og:description" content="Posez vos questions et commandez directement sur WhatsApp.">
+<meta property="og:description" content="Shampoings, masques, sérums, soins du visage et parfums à Ksibet el Médiouni, Monastir. Commande sur WhatsApp.">
 <meta property="og:image" content="https://soumabio.mooo.com/img/share.png">
+<link rel="canonical" href="https://soumabio.mooo.com/">
 <link rel="icon" type="image/png" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Gilda+Display&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--cream:#f8f8ec;--ink:#26351f;--deep:#234a30;--leaf:#5d8237;--lime:#a3ad3f;--gold:#d9b864;--bronze:#80601f}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:16px}
-body{margin:0;background:var(--cream);color:var(--ink);font:500 17px/1.6 Montserrat,"Segoe UI",sans-serif;overflow-x:clip}
-h1,h2{font-family:"Gilda Display",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
-h1{font-size:clamp(38px,5.2vw,68px)}
-h2{font-size:clamp(32px,4vw,48px)}
-p{margin:0;max-width:56ch}
-a{color:inherit}
-img,svg{display:block;max-width:100%}
-.wrap{width:min(1240px,100% - max(10vw,40px));margin-inline:auto}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
-
-nav{display:flex;align-items:center;gap:8px 28px;padding-block:18px;position:relative;z-index:2}
-nav .brand{margin-right:auto;display:flex;align-items:center;gap:10px;text-decoration:none;font:400 24px/1 "Gilda Display",Georgia,serif}
-nav .brand img{height:44px;width:auto}
-nav a:not(.brand){text-decoration:none;padding-block:10px;font-size:16px}
-nav a:not(.brand):hover{text-decoration:underline;text-underline-offset:5px}
-
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:10px 26px;border:0;border-radius:26px 26px 26px 4px;background:var(--deep);color:var(--cream);font:600 16px/1.3 Montserrat,"Segoe UI",sans-serif;text-decoration:none;cursor:pointer;transition:background .2s}
-.btn:hover{background:#17351f}
-.btn svg{width:22px;height:22px;flex:none}
-
-.hero{position:relative;overflow:hidden;padding-bottom:clamp(150px,19vw,290px)}
-.hero .grid{display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:32px;padding-top:clamp(12px,2vw,32px);position:relative;z-index:1}
-.hero p{margin:22px 0 32px;font-size:clamp(17px,1.5vw,20px)}
-.hero .mark{width:min(100%,400px,52vh);height:auto;margin-inline:auto}
-.garden{position:absolute;left:50%;bottom:-4px;transform:translateX(-50%);width:max(100%,900px);max-width:none;height:auto}
-
-.order{background:var(--deep);color:var(--cream);padding-block:clamp(40px,6vw,88px)}
-.order .wrap{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(32px,6vw,96px);align-items:start}
-.order ol{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:20px}
-.order li{padding-left:34px;position:relative}
-.order li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;background:var(--gold);border-radius:0 100% 0 100%}
-form{background:var(--cream);color:var(--ink);border-radius:36px 36px 36px 6px;padding:clamp(22px,3vw,40px);display:grid;gap:24px}
-fieldset{border:0;margin:0;padding:0}
-legend,.lab{font-weight:600;padding:0;margin-bottom:10px;display:block}
-.chips{display:flex;flex-wrap:wrap;gap:10px}
-.chips label{position:relative;cursor:pointer}
-.chips input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
-.chips span{display:flex;align-items:center;min-height:44px;padding:8px 18px;border:1.5px solid #7d8a68;border-radius:22px;font-size:16px}
-.chips input:checked+span{background:var(--leaf);background:#4a6b2b;border-color:#4a6b2b;color:#fff}
-.chips input:focus-visible+span{outline:3px solid var(--gold);outline-offset:3px}
-textarea{width:100%;min-height:112px;resize:vertical;padding:14px 16px;border:1.5px solid #7d8a68;border-radius:14px;background:#fff;color:var(--ink);font:500 16px/1.5 Montserrat,"Segoe UI",sans-serif}
-textarea::placeholder{color:#667058}
-
-.produits{background:#fff;padding-block:clamp(28px,4vw,56px) clamp(48px,6vw,88px)}
-.produits .tete{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:14px 40px}
-.produits .tete nav{padding:0;gap:4px 24px;flex-wrap:wrap}
-.produits .tete nav a{text-decoration:underline;text-underline-offset:5px}
-.rayon{padding-top:clamp(32px,4vw,56px)}
-h3{font:400 clamp(25px,2.6vw,34px)/1.15 "Gilda Display",Georgia,serif;margin:0 0 20px}
-.grille{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:36px 22px}
-article{display:flex;flex-direction:column}
-article img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:22px 22px 22px 4px;margin-bottom:14px;background:var(--cream)}
-.wide{grid-column:span 2}
-.wide img{aspect-ratio:8/5}
-article ul{list-style:none;margin:8px 0 14px;padding:0;font-size:15px;line-height:1.45}
-article li{padding:7px 0;border-top:1.5px solid #dfe2c8}
-article li b{display:block;font-weight:600}
-.lot{grid-column:span 2;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 22px;grid-template-rows:auto auto auto 1fr}
-.lot img{grid-row:1/-1;margin:0}
-.lot button{align-self:end;justify-self:start}
-h4{margin:0;font-weight:600;font-size:17px;line-height:1.3}
-article p{font-size:15px;line-height:1.5;margin:6px 0 14px}
-article p span{display:block;color:var(--bronze);font-weight:600}
-article button{margin-top:auto;align-self:start;min-height:44px;padding:8px 20px;border:1.5px solid var(--deep);border-radius:22px 22px 22px 4px;background:transparent;color:var(--deep);font:600 15px/1.2 Montserrat,"Segoe UI",sans-serif;cursor:pointer}
-article button:hover{background:#e9edd6}
-article button[aria-pressed=true]{background:var(--deep);color:var(--cream)}
-.parfums{background:var(--gold);border-radius:36px 36px 36px 6px;padding:clamp(20px,3vw,40px);justify-content:center}
-.parfums h4{font:400 clamp(26px,3vw,40px)/1.1 "Gilda Display",Georgia,serif}
-.parfums p{font-size:17px;margin:12px 0 20px}
-.parfums button{margin-top:0}
-.parfums button:not([aria-pressed=true]):hover{background:#ecd59a}
-#sel p{font-size:16px}
-#sel ul{list-style:none;margin:0;padding:0}
-#sel li{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:0;border-bottom:1.5px solid #c9ccac}
-#sel li::before{content:none}
-#sel li button{flex:none;min-height:44px;padding:0 4px;border:0;background:none;color:var(--bronze);font:600 15px Montserrat,"Segoe UI",sans-serif;text-decoration:underline;cursor:pointer}
-#barre{position:fixed;z-index:5;right:max(20px,env(safe-area-inset-right));bottom:max(20px,env(safe-area-inset-bottom));box-shadow:0 6px 24px #0d211455}
-#barre[hidden],#barre.cache{display:none}
-
-.contact{padding-block:clamp(48px,7vw,104px)}
-
-.lieu{margin-top:10px}
-.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:clamp(22px,3vw,36px)}
-.links>div{background:#fff;border-radius:28px 28px 28px 4px;padding:clamp(22px,2.6vw,34px);display:flex;flex-wrap:wrap;align-content:flex-start;gap:10px}
-.links>div>*{flex:none}
-.links svg{width:44px;height:44px}
-.links .wa{color:#1fa84a}
-.links h3{width:100%;margin:8px 0 0}
-.links p{width:100%;margin-bottom:10px}
-.links a{display:inline-flex;align-items:center;min-height:44px;font-size:16px;font-weight:600}
-.links a{padding:8px 20px;border:1.5px solid var(--deep);border-radius:22px 22px 22px 4px;color:var(--deep);text-decoration:none}
-.links a:hover{background:var(--deep);color:var(--cream)}
-
-footer{background:var(--deep);color:var(--cream);padding-block:30px;font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
-
-@media(max-width:820px){
- .links{grid-template-columns:1fr;gap:16px}
- .grille{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 16px}
- .order .wrap{grid-template-columns:1fr}
-}
-@media(max-width:640px){
- .lot{display:flex}
- .lot img{aspect-ratio:1;object-position:50% 65%;margin-bottom:14px}
- .lot button{align-self:start}
- nav a.hide{display:none}
- .hero .grid{grid-template-columns:1fr;gap:20px}
- .hero .mark{order:-1;width:min(58%,230px)}
- .hero p{margin:16px 0 24px}
- .hero .btn,form .btn{width:100%}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
-<body>
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
- <symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.300-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.900-.9 2.200s.9 2.500 1 2.700c.1.200 1.800 2.800 4.500 3.900 1.600.7 2.300.8 3.100.6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200 0-.1-.2-.2-.5-.300Z"/></symbol>
-</svg>
-
-<header class="hero" id="accueil">
- <nav class="wrap" aria-label="Navigation principale">
-  <a class="brand" href="#accueil"><img src="img/mark.png" alt="" width="39" height="44">Souma</a>
-  <a href="#produits">Produits</a>
-  <a class="hide" href="#commander">Commander</a>
-  <a href="#contact">Contact</a>
- </nav>
- <div class="wrap grid">
-  <div>
-   <h1>Souma, votre cosmétique bio</h1>
-   <p>Shampoings, masques, s&eacute;rums, soins du visage et parfums, &agrave; Ksibet el M&eacute;diouni, Monastir.</p>
-   <a class="btn" href="#produits">Voir les produits</a>
-  </div>
-  <img class="mark" src="img/mark.png" width="795" height="893" alt="Logo Souma : une feuille verte, une vrille et un profil de femme doré">
- </div>
- <svg class="garden" viewBox="0 0 1440 330" aria-hidden="true">
+<body data-r="">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.300-1.200l-.3-.2-3 .8.8-2.900-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.700 6.700 0 0 1-3.300-2.900c-.3-.4.200-.4.700-1.300.1-.2 0-.3 0-.4l-.8-1.900c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.900-.9 2.200s.9 2.500 1 2.700c.1.200 1.800 2.800 4.500 3.900 1.600.7 2.300.8 3.100.6.5-.1 1.500-.6 1.700-1.200.2-.6.2-1.100.1-1.200 0-.1-.2-.2-.5-.300Z"/></symbol></svg>
+<nav class="wrap menu" aria-label="Navigation principale">
+ <a class="brand" href="index.html"><img src="img/mark.png" alt="" width="39" height="44">Souma</a>
+ <a href="cheveux.html">Produits</a>
+ <a href="avis.html">Avis</a>
+ <a href="contact.html">Contact</a>
+ <a class="panier" href="panier.html">Panier <b data-nb>0</b></a>
+</nav>
+<main>
+<header class="hero"><div class="wrap acc">
+ <div class="titre"><h1>Souma, votre cosmétique bio</h1>
+ <p>Shampoings, masques, sérums, soins du visage et parfums, à Ksibet el Médiouni, Monastir.</p>
+ <div class="cherche"><label class="lab" for="q">Rechercher un produit</label><input id="q" type="search" placeholder="Shampoing, parfum, كريم" autocomplete="off" enterkeyhint="search"></div></div>
+ <div class="zone"><nav id="rayons" aria-label="Catégories"><h2>Nos catégories</h2><div class="rayons"><a href="cheveux.html"><img src="img/p/0013.jpg" alt="" width="800" height="1000"><b>Cheveux</b><span class="ar" lang="ar" dir="rtl">الشعر</span><span>10 produits</span></a><a href="parfums.html"><img src="img/p/parfum-victoria-s-secret.jpg" alt="" width="800" height="1000"><b>Parfums</b><span class="ar" lang="ar" dir="rtl">العطور</span><span>30 produits</span></a><a href="cremes.html"><img src="img/p/0052.jpg" alt="" width="800" height="1000"><b>Crèmes et masques</b><span class="ar" lang="ar" dir="rtl">كريمات وماسكات</span><span>11 produits</span></a><a href="serums.html"><img src="img/p/0082.jpg" alt="" width="800" height="1000"><b>Sérums et gels</b><span class="ar" lang="ar" dir="rtl">سيروم وجل</span><span>5 produits</span></a><a href="nettoyants.html"><img src="img/p/0091.jpg" alt="" width="800" height="1000"><b>Nettoyants visage</b><span class="ar" lang="ar" dir="rtl">تنظيف الوجه</span><span>9 produits</span></a><a href="maquillage.html"><img src="img/p/0016.jpg" alt="" width="800" height="1000"><b>Maquillage</b><span class="ar" lang="ar" dir="rtl">ماكياج</span><span>4 produits</span></a><a href="corps.html"><img src="img/p/0024.jpg" alt="" width="800" height="1000"><b>Corps</b><span class="ar" lang="ar" dir="rtl">الجسم</span><span>12 produits</span></a><a href="dents.html"><img src="img/p/0095.jpg" alt="" width="800" height="1000"><b>Dents</b><span class="ar" lang="ar" dir="rtl">الأسنان</span><span>4 produits</span></a><a href="homme.html"><img src="img/p/0073.jpg" alt="" width="800" height="1000"><b>Homme</b><span class="ar" lang="ar" dir="rtl">للرجال</span><span>1 produit</span></a><a href="maison.html"><img src="img/p/0054.jpg" alt="" width="800" height="1000"><b>Maison et accessoires</b><span class="ar" lang="ar" dir="rtl">البيت والإكسسوارات</span><span>2 produits</span></a></div></nav>
+ <p id="nb" aria-live="polite" hidden></p><div id="res" class="grille" hidden><article data-cat="cheveux" data-q="duo sidr masque et serum masque a l argile verte et a la vitamine e avec son serum a la vitamine e et a la glycerine cheveux ماسك وسيروم الشعر بالسدر الشعر قناع">
+ <a href="p/duo-sidr-masque-et-serum.html"><img src="img/p/0013.jpg" alt="Duo Sidr, masque et sérum" width="800" height="1000" loading="lazy"><h3>Duo Sidr, masque et sérum</h3><span class="ar" lang="ar" dir="rtl">ماسك وسيروم الشعر بالسدر</span></a>
+ <span class="prix">40 dt</span>
+ <button class="btn2" type="button" data-ajout="duo-sidr-masque-et-serum" aria-label="Ajouter au panier : Duo Sidr, masque et sérum">Ajouter</button>
+</article>
+<article data-cat="cheveux" data-q="duo avocat masque et serum masque a l avocat argile verte et vitamine e avec son serum cheveux a l avocat cheveux ماسك وسيروم الشعر بالافوكادو الشعر قناع">
+ <a href="p/duo-avocat-masque-et-serum.html"><img src="img/p/0027.jpg" alt="Duo Avocat, masque et sérum" width="800" height="1000" loading="lazy"><h3>Duo Avocat, masque et sérum</h3><span class="ar" lang="ar" dir="rtl">ماسك وسيروم الشعر بالأفوكادو</span></a>
+ <span class="prix">40 dt</span>
+ <button class="btn2" type="button" data-ajout="duo-avocat-masque-et-serum" aria-label="Ajouter au panier : Duo Avocat, masque et sérum">Ajouter</button>
+</article>
+<article data-cat="cheveux" data-q="masque cheveux clou de girofle glycerine 4 huiles et baton de clou de girofle tous types de cheveux cheveux ماسك الشعر بالقرنفل الشعر قناع">
+ <a href="p/masque-cheveux-clou-de-girofle.html"><img src="img/p/0026.jpg" alt="Masque cheveux clou de girofle" width="800" height="1000" loading="lazy"><h3>Masque cheveux clou de girofle</h3><span class="ar" lang="ar" dir="rtl">ماسك الشعر بالقرنفل</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="masque-cheveux-clou-de-girofle" aria-label="Ajouter au panier : Masque cheveux clou de girofle">Ajouter</button>
+</article>
+<article data-cat="cheveux" data-q="shampoing cheveux gras et deshydrates 5 huiles proteine de soie menthe romarin et glycerine cheveux شامبو للشعر الدهني والفاقد للترطيب الشعر شمبو شمبوان شمبوي">
+ <a href="p/shampoing-cheveux-gras-et-deshydrates.html"><img src="img/p/0088.jpg" alt="Shampoing cheveux gras et déshydratés" width="800" height="1000" loading="lazy"><h3>Shampoing cheveux gras et déshydratés</h3><span class="ar" lang="ar" dir="rtl">شامبو للشعر الدهني والفاقد للترطيب</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="shampoing-cheveux-gras-et-deshydrates" aria-label="Ajouter au panier : Shampoing cheveux gras et déshydratés">Ajouter</button>
+</article>
+<article data-cat="cheveux" data-q="shampoing sidr shampoing au sidr pour cheveux gras cheveux شامبو السدر الشعر شمبو شمبوان شمبوي">
+ <a href="p/shampoing-sidr.html"><img src="img/p/0090.jpg" alt="Shampoing Sidr" width="800" height="1000" loading="lazy"><h3>Shampoing Sidr</h3><span class="ar" lang="ar" dir="rtl">شامبو السدر</span></a>
+ <span class="prix">25 dt</span>
+ <button class="btn2" type="button" data-ajout="shampoing-sidr" aria-label="Ajouter au panier : Shampoing Sidr">Ajouter</button>
+</article>
+<article data-cat="cheveux" data-q="shampoing cheveux secs a la fleur d oranger pour cheveux secs cheveux شامبو للشعر الجاف الشعر شمبو شمبوان شمبوي">
+ <a href="p/shampoing-cheveux-secs.html"><img src="img/p/0020.jpg" alt="Shampoing cheveux secs" width="800" height="1000" loading="lazy"><h3>Shampoing cheveux secs</h3><span class="ar" lang="ar" dir="rtl">شامبو للشعر الجاف</span></a>
+ <span class="prix">25 dt</span>
+ <button class="btn2" type="button" data-ajout="shampoing-cheveux-secs" aria-label="Ajouter au panier : Shampoing cheveux secs">Ajouter</button>
+</article>
+<article data-cat="cheveux" data-q="shampoing a l ortie shampoing a l ortie riche en huiles naturelles cheveux شامبو الحريقه الشعر شمبو شمبوان شمبوي">
+ <a href="p/shampoing-a-l-ortie.html"><img src="img/p/0035.jpg" alt="Shampoing à l’ortie" width="800" height="1000" loading="lazy"><h3>Shampoing à l’ortie</h3><span class="ar" lang="ar" dir="rtl">شامبو الحرّيقة</span></a>
+ <span class="prix">25 dt</span>
+ <button class="btn2" type="button" data-ajout="shampoing-a-l-ortie" aria-label="Ajouter au panier : Shampoing à l’ortie">Ajouter</button>
+</article>
+<article data-cat="cheveux" data-q="kit anti poux shampoing anti poux serum anti poux et peigne fin cheveux مجموعه ضد القمل الشعر">
+ <a href="p/kit-anti-poux.html"><img src="img/p/0059.jpg" alt="Kit anti-poux" width="800" height="1000" loading="lazy"><h3>Kit anti-poux</h3><span class="ar" lang="ar" dir="rtl">مجموعة ضد القمل</span></a>
+ <span class="prix">45 dt</span>
+ <button class="btn2" type="button" data-ajout="kit-anti-poux" aria-label="Ajouter au panier : Kit anti-poux">Ajouter</button>
+</article>
+<article data-cat="cheveux" data-q="bain d huile anti chute huiles vegetales et vitamine e cheveux حمام زيت ضد تساقط الشعر الشعر">
+ <a href="p/bain-d-huile-anti-chute.html"><img src="img/p/0085.jpg" alt="Bain d’huile anti-chute" width="800" height="1000" loading="lazy"><h3>Bain d’huile anti-chute</h3><span class="ar" lang="ar" dir="rtl">حمّام زيت ضد تساقط الشعر</span></a>
+ <span class="prix">25 dt</span>
+ <button class="btn2" type="button" data-ajout="bain-d-huile-anti-chute" aria-label="Ajouter au panier : Bain d’huile anti-chute">Ajouter</button>
+</article>
+<article data-cat="cheveux" data-q="gel cheveux gel cheveux a la vitamine e cheveux جل الشعر الشعر جال">
+ <a href="p/gel-cheveux.html"><img src="img/p/0070.jpg" alt="Gel cheveux" width="800" height="1000" loading="lazy"><h3>Gel cheveux</h3><span class="ar" lang="ar" dir="rtl">جل الشعر</span></a>
+ <span class="prix">5 dt</span>
+ <button class="btn2" type="button" data-ajout="gel-cheveux" aria-label="Ajouter au panier : Gel cheveux">Ajouter</button>
+</article>
+<article data-cat="cremes" data-q="pack louban gel nettoyant serum creme et masque au louban oliban cremes et masques باك اللبان كريمات وماسكات">
+ <a href="p/pack-louban.html"><img src="img/p/0052.jpg" alt="Pack Louban" width="800" height="1000" loading="lazy"><h3>Pack Louban</h3><span class="ar" lang="ar" dir="rtl">باك اللبان</span></a>
+ <span class="prix">55 dt</span>
+ <button class="btn2" type="button" data-ajout="pack-louban" aria-label="Ajouter au panier : Pack Louban">Ajouter</button>
+</article>
+<article data-cat="cremes" data-q="masque louban extrait de louban vitamine e et glycerine cremes et masques ماسك اللبان كريمات وماسكات قناع">
+ <a href="p/masque-louban.html"><img src="img/p/0028.jpg" alt="Masque louban" width="800" height="1000" loading="lazy"><h3>Masque louban</h3><span class="ar" lang="ar" dir="rtl">ماسك اللبان</span></a>
+ <span class="prix">10 dt</span>
+ <button class="btn2" type="button" data-ajout="masque-louban" aria-label="Ajouter au panier : Masque louban">Ajouter</button>
+</article>
+<article data-cat="cremes" data-q="creme louban extrait de louban vitamine e 2 huiles et glycerine cremes et masques كريم اللبان كريمات وماسكات">
+ <a href="p/creme-louban.html"><img src="img/p/0050.jpg" alt="Crème louban" width="800" height="1000" loading="lazy"><h3>Crème louban</h3><span class="ar" lang="ar" dir="rtl">كريم اللبان</span></a>
+ <span class="prix">25 dt</span>
+ <button class="btn2" type="button" data-ajout="creme-louban" aria-label="Ajouter au panier : Crème louban">Ajouter</button>
+</article>
+<article data-cat="cremes" data-q="creme hydratante au miel creme hydratante au miel cremes et masques كريم مرطب بالعسل كريمات وماسكات">
+ <a href="p/creme-hydratante-au-miel.html"><img src="img/p/0029.jpg" alt="Crème hydratante au miel" width="800" height="1000" loading="lazy"><h3>Crème hydratante au miel</h3><span class="ar" lang="ar" dir="rtl">كريم مرطّب بالعسل</span></a>
+ <span class="prix">30 dt</span>
+ <button class="btn2" type="button" data-ajout="creme-hydratante-au-miel" aria-label="Ajouter au panier : Crème hydratante au miel">Ajouter</button>
+</article>
+<article data-cat="cremes" data-q="creme hydratante rose creme hydratante a la glycerine cremes et masques كريم مرطب بالورد كريمات وماسكات">
+ <a href="p/creme-hydratante-rose.html"><img src="img/p/0040.jpg" alt="Crème hydratante rose" width="800" height="1000" loading="lazy"><h3>Crème hydratante rose</h3><span class="ar" lang="ar" dir="rtl">كريم مرطّب بالورد</span></a>
+ <span class="prix">10 dt</span>
+ <button class="btn2" type="button" data-ajout="creme-hydratante-rose" aria-label="Ajouter au panier : Crème hydratante rose">Ajouter</button>
+</article>
+<article data-cat="cremes" data-q="creme de carotte vitamine a eau de carotte huile de carotte et glycerine cremes et masques كريم الجزر كريمات وماسكات">
+ <a href="p/creme-de-carotte.html"><img src="img/p/0046.jpg" alt="Crème de carotte" width="800" height="1000" loading="lazy"><h3>Crème de carotte</h3><span class="ar" lang="ar" dir="rtl">كريم الجزر</span></a>
+ <span class="prix">30 dt</span>
+ <button class="btn2" type="button" data-ajout="creme-de-carotte" aria-label="Ajouter au panier : Crème de carotte">Ajouter</button>
+</article>
+<article data-cat="cremes" data-q="creme reglisse creme a la reglisse عرق السوس cremes et masques كريم عرق السوس كريمات وماسكات">
+ <a href="p/creme-reglisse.html"><img src="img/p/0047.jpg" alt="Crème réglisse" width="800" height="1000" loading="lazy"><h3>Crème réglisse</h3><span class="ar" lang="ar" dir="rtl">كريم عرق السوس</span></a>
+ <span class="prix">40 dt</span>
+ <button class="btn2" type="button" data-ajout="creme-reglisse" aria-label="Ajouter au panier : Crème réglisse">Ajouter</button>
+</article>
+<article data-cat="cremes" data-q="creme de jour collagene vitamine b5 5 huiles et aloe vera cremes et masques كريم النهار كريمات وماسكات">
+ <a href="p/creme-de-jour.html"><img src="img/p/0048.jpg" alt="Crème de jour" width="800" height="1000" loading="lazy"><h3>Crème de jour</h3><span class="ar" lang="ar" dir="rtl">كريم النهار</span></a>
+ <span class="prix">30 dt</span>
+ <button class="btn2" type="button" data-ajout="creme-de-jour" aria-label="Ajouter au panier : Crème de jour">Ajouter</button>
+</article>
+<article data-cat="cremes" data-q="creme avocat huile et extrait d avocat vitamine et glycerine cremes et masques كريم الافوكادو كريمات وماسكات">
+ <a href="p/creme-avocat.html"><img src="img/p/0049.jpg" alt="Crème avocat" width="800" height="1000" loading="lazy"><h3>Crème avocat</h3><span class="ar" lang="ar" dir="rtl">كريم الأفوكادو</span></a>
+ <span class="prix">30 dt</span>
+ <button class="btn2" type="button" data-ajout="creme-avocat" aria-label="Ajouter au panier : Crème avocat">Ajouter</button>
+</article>
+<article data-cat="cremes" data-q="ecran solaire invisible tous types de peau cremes et masques واقي شمس شفاف كريمات وماسكات">
+ <a href="p/ecran-solaire-invisible.html"><img src="img/p/0044.jpg" alt="Écran solaire invisible" width="800" height="1000" loading="lazy"><h3>Écran solaire invisible</h3><span class="ar" lang="ar" dir="rtl">واقي شمس شفّاف</span></a>
+ <span class="prix">35 dt</span>
+ <button class="btn2" type="button" data-ajout="ecran-solaire-invisible" aria-label="Ajouter au panier : Écran solaire invisible">Ajouter</button>
+</article>
+<article data-cat="cremes" data-q="ecran solaire teinte tous types de peau cremes et masques واقي شمس ملون كريمات وماسكات">
+ <a href="p/ecran-solaire-teinte.html"><img src="img/p/0045.jpg" alt="Écran solaire teinté" width="800" height="1000" loading="lazy"><h3>Écran solaire teinté</h3><span class="ar" lang="ar" dir="rtl">واقي شمس ملوّن</span></a>
+ <span class="prix">45 dt</span>
+ <button class="btn2" type="button" data-ajout="ecran-solaire-teinte" aria-label="Ajouter au panier : Écran solaire teinté">Ajouter</button>
+</article>
+<article data-cat="serums" data-q="serum vitamine c soin visage a la vitamine c et a la glycerine serums et gels سيروم فيتامين سي سيروم وجل">
+ <a href="p/serum-vitamine-c.html"><img src="img/p/0082.jpg" alt="Sérum vitamine C" width="800" height="1000" loading="lazy"><h3>Sérum vitamine C</h3><span class="ar" lang="ar" dir="rtl">سيروم فيتامين سي</span></a>
+ <span class="prix">25 dt</span>
+ <button class="btn2" type="button" data-ajout="serum-vitamine-c" aria-label="Ajouter au panier : Sérum vitamine C">Ajouter</button>
+</article>
+<article data-cat="serums" data-q="serum acide hyaluronique glycerine vitamine b5 et eau de rose serums et gels سيروم حمض الهيالورونيك سيروم وجل">
+ <a href="p/serum-acide-hyaluronique.html"><img src="img/p/0083.jpg" alt="Sérum acide hyaluronique" width="800" height="1000" loading="lazy"><h3>Sérum acide hyaluronique</h3><span class="ar" lang="ar" dir="rtl">سيروم حمض الهيالورونيك</span></a>
+ <span class="prix">30 dt</span>
+ <button class="btn2" type="button" data-ajout="serum-acide-hyaluronique" aria-label="Ajouter au panier : Sérum acide hyaluronique">Ajouter</button>
+</article>
+<article data-cat="serums" data-q="serum vitamine e vitamine e et collagene tous types de peau serums et gels سيروم فيتامين اي سيروم وجل">
+ <a href="p/serum-vitamine-e.html"><img src="img/p/0084.jpg" alt="Sérum vitamine E" width="800" height="1000" loading="lazy"><h3>Sérum vitamine E</h3><span class="ar" lang="ar" dir="rtl">سيروم فيتامين إي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="serum-vitamine-e" aria-label="Ajouter au panier : Sérum vitamine E">Ajouter</button>
+</article>
+<article data-cat="serums" data-q="serum aux 6 huiles vitamine e et 6 huiles serums et gels سيروم بسته زيوت سيروم وجل">
+ <a href="p/serum-aux-6-huiles.html"><img src="img/p/0081.jpg" alt="Sérum aux 6 huiles" width="800" height="1000" loading="lazy"><h3>Sérum aux 6 huiles</h3><span class="ar" lang="ar" dir="rtl">سيروم بستّة زيوت</span></a>
+ <span class="prix">10 dt</span>
+ <button class="btn2" type="button" data-ajout="serum-aux-6-huiles" aria-label="Ajouter au panier : Sérum aux 6 huiles">Ajouter</button>
+</article>
+<article data-cat="serums" data-q="gel aloe vera aloe vera glycerine et eau de rose serums et gels جل الصبار سيروم وجل جال">
+ <a href="p/gel-aloe-vera.html"><img src="img/p/0057.jpg" alt="Gel aloe vera" width="800" height="1000" loading="lazy"><h3>Gel aloe vera</h3><span class="ar" lang="ar" dir="rtl">جل الصبّار</span></a>
+ <span class="prix">10 dt</span>
+ <button class="btn2" type="button" data-ajout="gel-aloe-vera" aria-label="Ajouter au panier : Gel aloe vera">Ajouter</button>
+</article>
+<article data-cat="nettoyants" data-q="gel nettoyant aloe vera aloe vera eau de rose et 2 vitamines tous types de peau nettoyants visage جل منظف بالصبار تنظيف الوجه جال">
+ <a href="p/gel-nettoyant-aloe-vera.html"><img src="img/p/0091.jpg" alt="Gel nettoyant aloe vera" width="800" height="1000" loading="lazy"><h3>Gel nettoyant aloe vera</h3><span class="ar" lang="ar" dir="rtl">جل منظّف بالصبّار</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="gel-nettoyant-aloe-vera" aria-label="Ajouter au panier : Gel nettoyant aloe vera">Ajouter</button>
+</article>
+<article data-cat="nettoyants" data-q="mousse nettoyante nila bleue glycerine vitamine b5 et huile de noisette tous types de peau nettoyants visage رغوه منظفه بالنيله الزرقاء تنظيف الوجه">
+ <a href="p/mousse-nettoyante-nila-bleue.html"><img src="img/p/0093.jpg" alt="Mousse nettoyante nila bleue" width="800" height="1000" loading="lazy"><h3>Mousse nettoyante nila bleue</h3><span class="ar" lang="ar" dir="rtl">رغوة منظّفة بالنيلة الزرقاء</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="mousse-nettoyante-nila-bleue" aria-label="Ajouter au panier : Mousse nettoyante nila bleue">Ajouter</button>
+</article>
+<article data-cat="nettoyants" data-q="mousse nettoyante collagene vitamines b5 et e proteine de soie tous types de peau nettoyants visage رغوه منظفه بالكولاجين تنظيف الوجه">
+ <a href="p/mousse-nettoyante-collagene.html"><img src="img/p/0077.jpg" alt="Mousse nettoyante collagène" width="800" height="1000" loading="lazy"><h3>Mousse nettoyante collagène</h3><span class="ar" lang="ar" dir="rtl">رغوة منظّفة بالكولاجين</span></a>
+ <span class="prix">25 dt</span>
+ <button class="btn2" type="button" data-ajout="mousse-nettoyante-collagene" aria-label="Ajouter au panier : Mousse nettoyante collagène">Ajouter</button>
+</article>
+<article data-cat="nettoyants" data-q="mousse nettoyante vitamine c vitamine c vitamine b5 et proteine de soie nettoyants visage رغوه منظفه بفيتامين سي تنظيف الوجه">
+ <a href="p/mousse-nettoyante-vitamine-c.html"><img src="img/p/0078.jpg" alt="Mousse nettoyante vitamine C" width="800" height="1000" loading="lazy"><h3>Mousse nettoyante vitamine C</h3><span class="ar" lang="ar" dir="rtl">رغوة منظّفة بفيتامين سي</span></a>
+ <span class="prix">25 dt</span>
+ <button class="btn2" type="button" data-ajout="mousse-nettoyante-vitamine-c" aria-label="Ajouter au panier : Mousse nettoyante vitamine C">Ajouter</button>
+</article>
+<article data-cat="nettoyants" data-q="mousse nettoyante carotte mousse a la carotte a gauche sur la photo nettoyants visage رغوه منظفه بالجزر تنظيف الوجه">
+ <a href="p/mousse-nettoyante-carotte.html"><img src="img/p/0034.jpg" alt="Mousse nettoyante carotte" width="800" height="1000" loading="lazy"><h3>Mousse nettoyante carotte</h3><span class="ar" lang="ar" dir="rtl">رغوة منظّفة بالجزر</span></a>
+ <span class="prix">25 dt</span>
+ <button class="btn2" type="button" data-ajout="mousse-nettoyante-carotte" aria-label="Ajouter au panier : Mousse nettoyante carotte">Ajouter</button>
+</article>
+<article data-cat="nettoyants" data-q="mousse nettoyante cannelle mousse a la cannelle a droite sur la photo nettoyants visage رغوه منظفه بالقرفه تنظيف الوجه">
+ <a href="p/mousse-nettoyante-cannelle.html"><img src="img/p/0034.jpg" alt="Mousse nettoyante cannelle" width="800" height="1000" loading="lazy"><h3>Mousse nettoyante cannelle</h3><span class="ar" lang="ar" dir="rtl">رغوة منظّفة بالقرفة</span></a>
+ <span class="prix">25 dt</span>
+ <button class="btn2" type="button" data-ajout="mousse-nettoyante-cannelle" aria-label="Ajouter au panier : Mousse nettoyante cannelle">Ajouter</button>
+</article>
+<article data-cat="nettoyants" data-q="lait demaquillant eau de fleur d oranger huile d amande huile d olive et glycerine tous types de peau nettoyants visage حليب مزيل الماكياج تنظيف الوجه مكياج">
+ <a href="p/lait-demaquillant.html"><img src="img/p/0032.jpg" alt="Lait démaquillant" width="800" height="1000" loading="lazy"><h3>Lait démaquillant</h3><span class="ar" lang="ar" dir="rtl">حليب مزيل الماكياج</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="lait-demaquillant" aria-label="Ajouter au panier : Lait démaquillant">Ajouter</button>
+</article>
+<article data-cat="nettoyants" data-q="gommage cafe poudre de cafe vitamine e et huiles nettoyants visage مقشر القهوه تنظيف الوجه قماج قوماج">
+ <a href="p/gommage-cafe.html"><img src="img/p/0038.jpg" alt="Gommage café" width="800" height="1000" loading="lazy"><h3>Gommage café</h3><span class="ar" lang="ar" dir="rtl">مقشّر القهوة</span></a>
+ <span class="prix">10 dt</span>
+ <button class="btn2" type="button" data-ajout="gommage-cafe" aria-label="Ajouter au panier : Gommage café">Ajouter</button>
+</article>
+<article data-cat="nettoyants" data-q="gommage figue de barbarie graines d abricot vitamines e et b5 3 huiles et glycerine nettoyants visage مقشر التين الشوكي الهندي تنظيف الوجه قماج قوماج">
+ <a href="p/gommage-figue-de-barbarie.html"><img src="img/p/0039.jpg" alt="Gommage figue de barbarie" width="800" height="1000" loading="lazy"><h3>Gommage figue de barbarie</h3><span class="ar" lang="ar" dir="rtl">مقشّر التين الشوكي (الهندي)</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="gommage-figue-de-barbarie" aria-label="Ajouter au panier : Gommage figue de barbarie">Ajouter</button>
+</article>
+<article data-cat="maquillage" data-q="anticerne soin du contour des yeux maquillage كريم الهالات السوداء ماكياج">
+ <a href="p/anticerne.html"><img src="img/p/0016.jpg" alt="Anticerne" width="800" height="1000" loading="lazy"><h3>Anticerne</h3><span class="ar" lang="ar" dir="rtl">كريم الهالات السوداء</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="anticerne" aria-label="Ajouter au panier : Anticerne">Ajouter</button>
+</article>
+<article data-cat="maquillage" data-q="mascara bio noir et volume maquillage ماسكارا طبيعيه ماكياج قناع">
+ <a href="p/mascara-bio.html"><img src="img/p/0017.jpg" alt="Mascara bio" width="800" height="1000" loading="lazy"><h3>Mascara bio</h3><span class="ar" lang="ar" dir="rtl">ماسكارا طبيعية</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="mascara-bio" aria-label="Ajouter au panier : Mascara bio">Ajouter</button>
+</article>
+<article data-cat="maquillage" data-q="fixateur sourcils pour fixer les sourcils maquillage مثبت الحواجب ماكياج">
+ <a href="p/fixateur-sourcils.html"><img src="img/p/0033.jpg" alt="Fixateur sourcils" width="800" height="1000" loading="lazy"><h3>Fixateur sourcils</h3><span class="ar" lang="ar" dir="rtl">مثبّت الحواجب</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="fixateur-sourcils" aria-label="Ajouter au panier : Fixateur sourcils">Ajouter</button>
+</article>
+<article data-cat="maquillage" data-q="gloss et baume a levres un gloss teinte ou un baume au choix maquillage ملمع ومرطب الشفاه ماكياج">
+ <a href="p/gloss-et-baume-a-levres.html"><img src="img/p/0087.jpg" alt="Gloss et baume à lèvres" width="800" height="1000" loading="lazy"><h3>Gloss et baume à lèvres</h3><span class="ar" lang="ar" dir="rtl">ملمّع ومرطّب الشفاه</span></a>
+ <span class="prix">10 dt <small>ou 15 dt les deux</small></span>
+ <a class="btn2" href="p/gloss-et-baume-a-levres.html" aria-label="Choisir : Gloss et baume à lèvres">Choisir</a>
+</article>
+<article data-cat="corps" data-q="pack musc tahara gel intime lait de corps brume et petit flacon parfume corps باك مسك الطهاره الجسم">
+ <a href="p/pack-musc-tahara.html"><img src="img/p/0024.jpg" alt="Pack Musc Tahara" width="800" height="1000" loading="lazy"><h3>Pack Musc Tahara</h3><span class="ar" lang="ar" dir="rtl">باك مسك الطهارة</span></a>
+ <span class="prix">40 dt</span>
+ <button class="btn2" type="button" data-ajout="pack-musc-tahara" aria-label="Ajouter au panier : Pack Musc Tahara">Ajouter</button>
+</article>
+<article data-cat="corps" data-q="gel douche gel douche souma avec pompe corps جل الاستحمام الجسم جال">
+ <a href="p/gel-douche.html"><img src="img/p/0022.jpg" alt="Gel douche" width="800" height="1000" loading="lazy"><h3>Gel douche</h3><span class="ar" lang="ar" dir="rtl">جل الاستحمام</span></a>
+ <span class="prix">10 dt <small>ou 15 dt les deux</small></span>
+ <button class="btn2" type="button" data-ajout="gel-douche" aria-label="Ajouter au panier : Gel douche">Ajouter</button>
+</article>
+<article data-cat="corps" data-q="creme eclaircissante creme hydratante pour le corps tous types de peau corps كريم تفتيح للجسم الجسم">
+ <a href="p/creme-eclaircissante.html"><img src="img/p/0051.jpg" alt="Crème éclaircissante" width="800" height="1000" loading="lazy"><h3>Crème éclaircissante</h3><span class="ar" lang="ar" dir="rtl">كريم تفتيح للجسم</span></a>
+ <span class="prix">25 dt</span>
+ <button class="btn2" type="button" data-ajout="creme-eclaircissante" aria-label="Ajouter au panier : Crème éclaircissante">Ajouter</button>
+</article>
+<article data-cat="corps" data-q="creme mains collagene vitamine b5 aloe vera et 4 huiles corps كريم لليدين الجسم">
+ <a href="p/creme-mains.html"><img src="img/p/0037.jpg" alt="Crème mains" width="800" height="1000" loading="lazy"><h3>Crème mains</h3><span class="ar" lang="ar" dir="rtl">كريم لليدين</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="creme-mains" aria-label="Ajouter au panier : Crème mains">Ajouter</button>
+</article>
+<article data-cat="corps" data-q="creme pieds beurre de karite 2 huiles vitamines e et b5 corps كريم للقدمين الجسم">
+ <a href="p/creme-pieds.html"><img src="img/p/0031.jpg" alt="Crème pieds" width="800" height="1000" loading="lazy"><h3>Crème pieds</h3><span class="ar" lang="ar" dir="rtl">كريم للقدمين</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="creme-pieds" aria-label="Ajouter au panier : Crème pieds">Ajouter</button>
+</article>
+<article data-cat="corps" data-q="stick bio deodorant naturel en creme nigelle noix de coco karite oxyde de zinc et vitamine e corps مزيل عرق طبيعي الجسم ديودوران">
+ <a href="p/stick-bio.html"><img src="img/p/0030.jpg" alt="Stick bio" width="800" height="1000" loading="lazy"><h3>Stick bio</h3><span class="ar" lang="ar" dir="rtl">مزيل عرق طبيعي</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="stick-bio" aria-label="Ajouter au panier : Stick bio">Ajouter</button>
+</article>
+<article data-cat="corps" data-q="poudre anti odeur pieds carbonate de sodium alun et kaolin corps مزيل رايحه القدمين الجسم">
+ <a href="p/poudre-anti-odeur-pieds.html"><img src="img/p/0071.jpg" alt="Poudre anti-odeur pieds" width="800" height="1000" loading="lazy"><h3>Poudre anti-odeur pieds</h3><span class="ar" lang="ar" dir="rtl">مزيل رائحة القدمين</span></a>
+ <span class="prix">5 dt</span>
+ <button class="btn2" type="button" data-ajout="poudre-anti-odeur-pieds" aria-label="Ajouter au panier : Poudre anti-odeur pieds">Ajouter</button>
+</article>
+<article data-cat="corps" data-q="sel de bain mangue sel de bain a la mangue corps ملح الحمام بالمانجو الجسم">
+ <a href="p/sel-de-bain-mangue.html"><img src="img/p/0042.jpg" alt="Sel de bain mangue" width="800" height="1000" loading="lazy"><h3>Sel de bain mangue</h3><span class="ar" lang="ar" dir="rtl">ملح الحمّام بالمانجو</span></a>
+ <span class="prix">5 dt</span>
+ <button class="btn2" type="button" data-ajout="sel-de-bain-mangue" aria-label="Ajouter au panier : Sel de bain mangue">Ajouter</button>
+</article>
+<article data-cat="corps" data-q="cire naturelle glycerine citron et sucre corps حلاوه طبيعيه لازاله الشعر الجسم">
+ <a href="p/cire-naturelle.html"><img src="img/p/0043.jpg" alt="Cire naturelle" width="800" height="1000" loading="lazy"><h3>Cire naturelle</h3><span class="ar" lang="ar" dir="rtl">حلاوة طبيعية لإزالة الشعر</span></a>
+ <span class="prix">5 dt</span>
+ <button class="btn2" type="button" data-ajout="cire-naturelle" aria-label="Ajouter au panier : Cire naturelle">Ajouter</button>
+</article>
+<article data-cat="corps" data-q="gel de massage bicarbonate de soude et camphre corps جل للتدليك الجسم جال">
+ <a href="p/gel-de-massage.html"><img src="img/p/0036.jpg" alt="Gel de massage" width="800" height="1000" loading="lazy"><h3>Gel de massage</h3><span class="ar" lang="ar" dir="rtl">جل للتدليك</span></a>
+ <span class="prix">10 dt</span>
+ <button class="btn2" type="button" data-ajout="gel-de-massage" aria-label="Ajouter au panier : Gel de massage">Ajouter</button>
+</article>
+<article data-cat="corps" data-q="huile de massage menthe et camphre corps زيت للتدليك الجسم">
+ <a href="p/huile-de-massage.html"><img src="img/p/0055.jpg" alt="Huile de massage" width="800" height="1000" loading="lazy"><h3>Huile de massage</h3><span class="ar" lang="ar" dir="rtl">زيت للتدليك</span></a>
+ <span class="prix">10 dt</span>
+ <button class="btn2" type="button" data-ajout="huile-de-massage" aria-label="Ajouter au panier : Huile de massage">Ajouter</button>
+</article>
+<article data-cat="corps" data-q="duo massage gel et huile le gel de massage 250 g et l huile de massage ensemble corps جل وزيت للتدليك الجسم جال">
+ <a href="p/duo-massage-gel-et-huile.html"><img src="img/p/0056.jpg" alt="Duo massage, gel et huile" width="800" height="1000" loading="lazy"><h3>Duo massage, gel et huile</h3><span class="ar" lang="ar" dir="rtl">جل وزيت للتدليك</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="duo-massage-gel-et-huile" aria-label="Ajouter au panier : Duo massage, gel et huile">Ajouter</button>
+</article>
+<article data-cat="dents" data-q="dentifrice charbon actif charbon carbonate de sodium glycerine et huile de coco dents معجون اسنان بالفحم النشط الاسنان">
+ <a href="p/dentifrice-charbon-actif.html"><img src="img/p/0095.jpg" alt="Dentifrice charbon actif" width="800" height="1000" loading="lazy"><h3>Dentifrice charbon actif</h3><span class="ar" lang="ar" dir="rtl">معجون أسنان بالفحم النشط</span></a>
+ <span class="prix">10 dt</span>
+ <button class="btn2" type="button" data-ajout="dentifrice-charbon-actif" aria-label="Ajouter au panier : Dentifrice charbon actif">Ajouter</button>
+</article>
+<article data-cat="dents" data-q="dentifrice argile blanche argile carbonate de sodium glycerine et huile de coco dents معجون اسنان بالطين الابيض الاسنان">
+ <a href="p/dentifrice-argile-blanche.html"><img src="img/p/0096.jpg" alt="Dentifrice argile blanche" width="800" height="1000" loading="lazy"><h3>Dentifrice argile blanche</h3><span class="ar" lang="ar" dir="rtl">معجون أسنان بالطين الأبيض</span></a>
+ <span class="prix">10 dt</span>
+ <button class="btn2" type="button" data-ajout="dentifrice-argile-blanche" aria-label="Ajouter au panier : Dentifrice argile blanche">Ajouter</button>
+</article>
+<article data-cat="dents" data-q="bain de bouche glycerine menthol et eau de menthe dents غسول الفم الاسنان">
+ <a href="p/bain-de-bouche.html"><img src="img/p/0074.jpg" alt="Bain de bouche" width="800" height="1000" loading="lazy"><h3>Bain de bouche</h3><span class="ar" lang="ar" dir="rtl">غسول الفم</span></a>
+ <span class="prix">10 dt</span>
+ <button class="btn2" type="button" data-ajout="bain-de-bouche" aria-label="Ajouter au panier : Bain de bouche">Ajouter</button>
+</article>
+<article data-cat="dents" data-q="duo dentifrice et bain de bouche le dentifrice a l argile blanche et le bain de bouche dents معجون اسنان وغسول الفم الاسنان">
+ <a href="p/duo-dentifrice-et-bain-de-bouche.html"><img src="img/p/0075.jpg" alt="Duo dentifrice et bain de bouche" width="800" height="1000" loading="lazy"><h3>Duo dentifrice et bain de bouche</h3><span class="ar" lang="ar" dir="rtl">معجون أسنان وغسول الفم</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="duo-dentifrice-et-bain-de-bouche" aria-label="Ajouter au panier : Duo dentifrice et bain de bouche">Ajouter</button>
+</article>
+<article data-cat="homme" data-q="coffret homme mousse homme 150 ml serum barbe blaireau et rasoir homme مجموعه الحلاقه واللحيه للرجال للرجال">
+ <a href="p/coffret-homme.html"><img src="img/p/0073.jpg" alt="Coffret homme" width="800" height="1000" loading="lazy"><h3>Coffret homme</h3><span class="ar" lang="ar" dir="rtl">مجموعة الحلاقة واللحية للرجال</span></a>
+ <span class="prix">40 dt</span>
+ <button class="btn2" type="button" data-ajout="coffret-homme" aria-label="Ajouter au panier : Coffret homme">Ajouter</button>
+</article>
+<article data-cat="maison" data-q="air fresh pour la voiture les espaces et les vetements plusieurs senteurs au choix demandez la liste sur whatsapp maison et accessoires معطر السياره والبيت والملابس البيت والاكسسوارات">
+ <a href="p/air-fresh.html"><img src="img/p/0054.jpg" alt="Air Fresh" width="800" height="1000" loading="lazy"><h3>Air Fresh</h3><span class="ar" lang="ar" dir="rtl">معطّر السيارة والبيت والملابس</span></a>
+ <span class="prix">7,5 dt <small>ou 10 dt les deux</small></span>
+ <button class="btn2" type="button" data-ajout="air-fresh" aria-label="Ajouter au panier : Air Fresh">Ajouter</button>
+</article>
+<article data-cat="maison" data-q="spray lunettes nettoyant pour lunettes maison et accessoires بخاخ تنظيف النظارات البيت والاكسسوارات">
+ <a href="p/spray-lunettes.html"><img src="img/p/0018.jpg" alt="Spray lunettes" width="800" height="1000" loading="lazy"><h3>Spray lunettes</h3><span class="ar" lang="ar" dir="rtl">بخّاخ تنظيف النظّارات</span></a>
+ <span class="prix">5 dt</span>
+ <button class="btn2" type="button" data-ajout="spray-lunettes" aria-label="Ajouter au panier : Spray lunettes">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum victoria s secret parfum victoria s secret pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-victoria-s-secret.html"><img src="img/p/parfum-victoria-s-secret.jpg" alt="Parfum Victoria's Secret" width="800" height="1000" loading="lazy"><h3>Parfum Victoria's Secret</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-victoria-s-secret" aria-label="Ajouter au panier : Parfum Victoria's Secret">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum diamant parfum diamant pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-diamant.html"><img src="img/p/parfum-diamant.jpg" alt="Parfum Diamant" width="800" height="1000" loading="lazy"><h3>Parfum Diamant</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-diamant" aria-label="Ajouter au panier : Parfum Diamant">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum j adore parfum j adore pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-j-adore.html"><img src="img/p/parfum-j-adore.jpg" alt="Parfum J'adore" width="800" height="1000" loading="lazy"><h3>Parfum J'adore</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-j-adore" aria-label="Ajouter au panier : Parfum J'adore">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum glamour parfum glamour pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-glamour.html"><img src="img/p/parfum-glamour.jpg" alt="Parfum Glamour" width="800" height="1000" loading="lazy"><h3>Parfum Glamour</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-glamour" aria-label="Ajouter au panier : Parfum Glamour">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum la nuit tresor parfum la nuit tresor pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-la-nuit-tresor.html"><img src="img/p/parfum-la-nuit-tresor.jpg" alt="Parfum La Nuit Trésor" width="800" height="1000" loading="lazy"><h3>Parfum La Nuit Trésor</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-la-nuit-tresor" aria-label="Ajouter au panier : Parfum La Nuit Trésor">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum kayali marshmallow parfum kayali marshmallow pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-kayali-marshmallow.html"><img src="img/p/parfum-kayali-marshmallow.jpg" alt="Parfum Kayali Marshmallow" width="800" height="1000" loading="lazy"><h3>Parfum Kayali Marshmallow</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-kayali-marshmallow" aria-label="Ajouter au panier : Parfum Kayali Marshmallow">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum libre intense parfum libre intense pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-libre-intense.html"><img src="img/p/parfum-libre-intense.jpg" alt="Parfum Libre Intense" width="800" height="1000" loading="lazy"><h3>Parfum Libre Intense</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-libre-intense" aria-label="Ajouter au panier : Parfum Libre Intense">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum scandal parfum scandal pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-scandal.html"><img src="img/p/parfum-scandal.jpg" alt="Parfum Scandal" width="800" height="1000" loading="lazy"><h3>Parfum Scandal</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-scandal" aria-label="Ajouter au panier : Parfum Scandal">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum mon paris parfum mon paris pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-mon-paris.html"><img src="img/p/parfum-mon-paris.jpg" alt="Parfum Mon Paris" width="800" height="1000" loading="lazy"><h3>Parfum Mon Paris</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-mon-paris" aria-label="Ajouter au panier : Parfum Mon Paris">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum gucci bloom parfum gucci bloom pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-gucci-bloom.html"><img src="img/p/parfum-gucci-bloom.jpg" alt="Parfum Gucci Bloom" width="800" height="1000" loading="lazy"><h3>Parfum Gucci Bloom</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-gucci-bloom" aria-label="Ajouter au panier : Parfum Gucci Bloom">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum l interdit parfum l interdit pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-l-interdit.html"><img src="img/p/parfum-l-interdit.jpg" alt="Parfum L'Interdit" width="800" height="1000" loading="lazy"><h3>Parfum L'Interdit</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-l-interdit" aria-label="Ajouter au panier : Parfum L'Interdit">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum coco vanille parfum coco vanille pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-coco-vanille.html"><img src="img/p/parfum-coco-vanille.jpg" alt="Parfum Coco Vanille" width="800" height="1000" loading="lazy"><h3>Parfum Coco Vanille</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-coco-vanille" aria-label="Ajouter au panier : Parfum Coco Vanille">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum zara parfum zara pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-zara.html"><img src="img/p/parfum-zara.jpg" alt="Parfum Zara" width="800" height="1000" loading="lazy"><h3>Parfum Zara</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-zara" aria-label="Ajouter au panier : Parfum Zara">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum yara parfum yara pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-yara.html"><img src="img/p/parfum-yara.jpg" alt="Parfum Yara" width="800" height="1000" loading="lazy"><h3>Parfum Yara</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-yara" aria-label="Ajouter au panier : Parfum Yara">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum one million gold parfum one million gold pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-one-million-gold.html"><img src="img/p/parfum-one-million-gold.jpg" alt="Parfum One Million Gold" width="800" height="1000" loading="lazy"><h3>Parfum One Million Gold</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-one-million-gold" aria-label="Ajouter au panier : Parfum One Million Gold">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum amirat al arab parfum amirat al arab pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-amirat-al-arab.html"><img src="img/p/parfum-amirat-al-arab.jpg" alt="Parfum Amirat Al Arab" width="800" height="1000" loading="lazy"><h3>Parfum Amirat Al Arab</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-amirat-al-arab" aria-label="Ajouter au panier : Parfum Amirat Al Arab">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum baccarat rouge parfum baccarat rouge pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-baccarat-rouge.html"><img src="img/p/parfum-baccarat-rouge.jpg" alt="Parfum Baccarat Rouge" width="800" height="1000" loading="lazy"><h3>Parfum Baccarat Rouge</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-baccarat-rouge" aria-label="Ajouter au panier : Parfum Baccarat Rouge">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum you parfum you pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-you.html"><img src="img/p/parfum-you.jpg" alt="Parfum You" width="800" height="1000" loading="lazy"><h3>Parfum You</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-you" aria-label="Ajouter au panier : Parfum You">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum good girl parfum good girl pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-good-girl.html"><img src="img/p/parfum-good-girl.jpg" alt="Parfum Good Girl" width="800" height="1000" loading="lazy"><h3>Parfum Good Girl</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-good-girl" aria-label="Ajouter au panier : Parfum Good Girl">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum my way parfum my way pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-my-way.html"><img src="img/p/parfum-my-way.jpg" alt="Parfum My Way" width="800" height="1000" loading="lazy"><h3>Parfum My Way</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-my-way" aria-label="Ajouter au panier : Parfum My Way">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum escada parfum escada pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-escada.html"><img src="img/p/parfum-escada.jpg" alt="Parfum Escada" width="800" height="1000" loading="lazy"><h3>Parfum Escada</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-escada" aria-label="Ajouter au panier : Parfum Escada">Ajouter</button>
+</article>
+<article data-cat="parfums-femme" data-q="parfum si parfum si pour femme flacon spray de 50 ml parfums femme عطر نسايي عطور نساييه عطور بارفان برفان ريحه">
+ <a href="p/parfum-si.html"><img src="img/p/parfum-si.jpg" alt="Parfum Si" width="800" height="1000" loading="lazy"><h3>Parfum Si</h3><span class="ar" lang="ar" dir="rtl">عطر نسائي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-si" aria-label="Ajouter au panier : Parfum Si">Ajouter</button>
+</article>
+<article data-cat="parfums-homme" data-q="parfum silver scent parfum silver scent pour homme et femme flacon spray de 50 ml parfums homme عطر للرجال والنساء عطور رجاليه عطور بارفان برفان ريحه">
+ <a href="p/parfum-silver-scent.html"><img src="img/p/parfum-silver-scent.jpg" alt="Parfum Silver Scent" width="800" height="1000" loading="lazy"><h3>Parfum Silver Scent</h3><span class="ar" lang="ar" dir="rtl">عطر للرجال والنساء</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-silver-scent" aria-label="Ajouter au panier : Parfum Silver Scent">Ajouter</button>
+</article>
+<article data-cat="parfums-homme" data-q="parfum azzaro wanted parfum azzaro wanted pour homme flacon spray de 50 ml parfums homme عطر رجالي عطور رجاليه عطور بارفان برفان ريحه">
+ <a href="p/parfum-azzaro-wanted.html"><img src="img/p/parfum-azzaro-wanted.jpg" alt="Parfum Azzaro Wanted" width="800" height="1000" loading="lazy"><h3>Parfum Azzaro Wanted</h3><span class="ar" lang="ar" dir="rtl">عطر رجالي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-azzaro-wanted" aria-label="Ajouter au panier : Parfum Azzaro Wanted">Ajouter</button>
+</article>
+<article data-cat="parfums-homme" data-q="parfum allure sport parfum allure sport pour homme flacon spray de 50 ml parfums homme عطر رجالي عطور رجاليه عطور بارفان برفان ريحه">
+ <a href="p/parfum-allure-sport.html"><img src="img/p/parfum-allure-sport.jpg" alt="Parfum Allure Sport" width="800" height="1000" loading="lazy"><h3>Parfum Allure Sport</h3><span class="ar" lang="ar" dir="rtl">عطر رجالي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-allure-sport" aria-label="Ajouter au panier : Parfum Allure Sport">Ajouter</button>
+</article>
+<article data-cat="parfums-homme" data-q="parfum blanc xs parfum blanc xs pour homme flacon spray de 50 ml parfums homme عطر رجالي عطور رجاليه عطور بارفان برفان ريحه">
+ <a href="p/parfum-blanc-xs.html"><img src="img/p/parfum-blanc-xs.jpg" alt="Parfum Blanc XS" width="800" height="1000" loading="lazy"><h3>Parfum Blanc XS</h3><span class="ar" lang="ar" dir="rtl">عطر رجالي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-blanc-xs" aria-label="Ajouter au panier : Parfum Blanc XS">Ajouter</button>
+</article>
+<article data-cat="parfums-homme" data-q="parfum sauvage parfum sauvage pour homme flacon spray de 50 ml parfums homme عطر رجالي عطور رجاليه عطور بارفان برفان ريحه">
+ <a href="p/parfum-sauvage.html"><img src="img/p/parfum-sauvage.jpg" alt="Parfum Sauvage" width="800" height="1000" loading="lazy"><h3>Parfum Sauvage</h3><span class="ar" lang="ar" dir="rtl">عطر رجالي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-sauvage" aria-label="Ajouter au panier : Parfum Sauvage">Ajouter</button>
+</article>
+<article data-cat="parfums-homme" data-q="parfum bad diesel parfum bad diesel pour homme flacon spray de 50 ml parfums homme عطر رجالي عطور رجاليه عطور بارفان برفان ريحه">
+ <a href="p/parfum-bad-diesel.html"><img src="img/p/parfum-bad-diesel.jpg" alt="Parfum Bad Diesel" width="800" height="1000" loading="lazy"><h3>Parfum Bad Diesel</h3><span class="ar" lang="ar" dir="rtl">عطر رجالي</span></a>
+ <span class="prix">15 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-bad-diesel" aria-label="Ajouter au panier : Parfum Bad Diesel">Ajouter</button>
+</article>
+<article data-cat="parfums-homme" data-q="parfum terre d hermes parfum terre d hermes pour homme flacon spray de 50 ml parfums homme عطر رجالي عطور رجاليه عطور بارفان برفان ريحه">
+ <a href="p/parfum-terre-d-hermes.html"><img src="img/p/parfum-terre-d-hermes.jpg" alt="Parfum Terre d'Hermès" width="800" height="1000" loading="lazy"><h3>Parfum Terre d'Hermès</h3><span class="ar" lang="ar" dir="rtl">عطر رجالي</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-terre-d-hermes" aria-label="Ajouter au panier : Parfum Terre d'Hermès">Ajouter</button>
+</article>
+<article data-cat="parfums-homme" data-q="parfum hugo boss parfum hugo boss pour homme flacon spray de 50 ml parfums homme عطر رجالي عطور رجاليه عطور بارفان برفان ريحه">
+ <a href="p/parfum-hugo-boss.html"><img src="img/p/parfum-hugo-boss.jpg" alt="Parfum Hugo Boss" width="800" height="1000" loading="lazy"><h3>Parfum Hugo Boss</h3><span class="ar" lang="ar" dir="rtl">عطر رجالي</span></a>
+ <span class="prix">20 dt</span>
+ <button class="btn2" type="button" data-ajout="parfum-hugo-boss" aria-label="Ajouter au panier : Parfum Hugo Boss">Ajouter</button>
+</article></div>
+ <p id="vide" hidden>Aucun produit trouvé. Essayez un autre mot, ou <a href="contact.html">posez-nous la question</a>.</p></div>
+ <section class="mots" aria-label="Avis clientes"><div class="defile" tabindex="0" role="group" aria-label="Messages de clients"><figure class="avis"><blockquote lang="ar" dir="rtl">يعطيك الصحة crème عرق السوس مش نرمال يهبل ربي يباركلك</blockquote><figcaption><a href="p/creme-reglisse.html">Crème réglisse</a></figcaption></figure><figure class="avis"><blockquote lang="ar" dir="rtl">عجبني البارفان و قعد فيّا، يعطيك الصحة، ماشاء الله</blockquote></figure><figure class="avis"><blockquote lang="ar" dir="rtl">ربي يباركلك، منتوج القمل من ثاني استعمال ماشاء الله</blockquote><figcaption><a href="p/kit-anti-poux.html">Kit anti-poux</a></figcaption></figure><figure class="avis"><blockquote lang="ar" dir="rtl">خذيت منهم وونهار و طولو و اني حاطه منهم حاجه رعب</blockquote></figure></div><a href="avis.html">Lire tous les avis</a></section></div><svg class="garden" viewBox="0 0 1440 330" aria-hidden="true">
   <defs>
    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b9c266"/><stop offset="1" stop-color="#8ba145"/></linearGradient>
    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8fa03c"/><stop offset="1" stop-color="#4c7336"/></linearGradient>
@@ -179,81 +500,34 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 3
    <use href="#lf" transform="translate(1130 340) rotate(-8) scale(.82)"/><use href="#lf" transform="translate(1425 335) rotate(-20) scale(1.05)"/>
   </g>
   <path d="M0 292C240 250 430 312 720 296S1190 250 1440 288V331H0Z" fill="#fff"/>
- </svg>
-</header>
-
-<main>
-<section class="produits" id="produits">
- <div class="wrap">
-  <div class="tete">
-   <h2>Les produits Souma</h2>
-   <nav aria-label="Rayons"><a href="#packs">Packs</a><a href="#cheveux">Cheveux</a><a href="#visage">Visage</a><a href="#corps">Corps</a></nav>
-  </div>
-  <div id="rayons"></div>
-  <noscript><p>Contactez-nous sur WhatsApp au 95 311 958 pour voir nos produits.</p></noscript>
- </div>
-</section>
-<section class="order" id="commander">
- <div class="wrap">
-  <div>
-   <h2>Commander, c’est une simple conversation</h2>
-   <ol>
-    <li>Ajoutez les produits qui vous plaisent, ou posez simplement votre question.</li>
-    <li>WhatsApp s’ouvre avec votre message déjà écrit. Vous n’avez plus qu’à l’envoyer.</li>
-    <li>Nous vous répondons pour vous conseiller et convenir de la commande avec vous.</li>
-   </ol>
-  </div>
-  <form id="f">
-   <div><span class="lab">Ma sélection</span><div id="sel" aria-live="polite"></div></div>
-   <div>
-    <label class="lab" for="msg">Votre message</label>
-    <textarea id="msg" placeholder="Votre question ou le produit qui vous intéresse"></textarea>
-   </div>
-   <fieldset>
-    <legend>Envoyer au</legend>
-    <div class="chips">
-     <label><input type="radio" name="tel" value="21695311958" checked><span>95 311 958</span></label>
-     <label><input type="radio" name="tel" value="21693802554"><span>93 802 554</span></label>
-    </div>
-   </fieldset>
-   <button class="btn" type="submit"><svg aria-hidden="true"><use href="#wa"/></svg>Ouvrir WhatsApp</button>
-  </form>
- </div>
-</section>
-
-<section class="contact" id="contact">
- <div class="wrap">
-  <h2>Retrouvez-nous</h2>
-  <p class="lieu">Ksibet el M&eacute;diouni, Monastir</p>
-  <div class="links">
-   <div>
-    <svg viewBox="0 0 44 44" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f9b233"/><stop offset=".5" stop-color="#e1306c"/><stop offset="1" stop-color="#6a35d9"/></linearGradient></defs><g fill="none" stroke="url(#ig)" stroke-width="4"><rect x="4" y="4" width="36" height="36" rx="11"/><circle cx="22" cy="22" r="8.500"/></g><circle cx="32" cy="12" r="2.500" fill="#b832a8"/></svg>
-    <h3>Instagram</h3>
-    <p>scosm_etiquebio</p>
-    <a href="https://www.instagram.com/scosm_etiquebio/" target="_blank" rel="noopener">Voir le profil</a>
-   </div>
-   <div>
-    <svg class="wa" aria-hidden="true"><use href="#wa"/></svg>
-    <h3>WhatsApp</h3>
-    <p>Deux num&eacute;ros, au choix</p>
-    <a href="https://wa.me/21695311958" target="_blank" rel="noopener">95 311 958</a>
-    <a href="https://wa.me/21693802554" target="_blank" rel="noopener">93 802 554</a>
-   </div>
-   <div>
-    <svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20" fill="#0866ff"/><path fill="#fff" d="M24.500 42V27h5l1-6h-6v-3.500c0-2 .8-3.200 3.300-3.200h2.900V9.200c-.8-.1-2.200-.3-3.900-.3-4.800 0-7.800 2.600-7.800 7.700V21h-5v6h5v15Z"/></svg>
-    <h3>Facebook</h3>
-    <p>s.cosm&eacute;tique bio</p>
-    <a href="https://www.facebook.com/profile.php?id=61557379384380" target="_blank" rel="noopener">Voir la page</a>
-   </div>
-  </div>
- </div>
-</section>
-</main>
-
-<a class="btn" id="barre" href="#commander" hidden></a>
-
-<footer><div class="wrap"><span>© <span id="y">2026</span> Souma Cosmétique Bio, Ksibet el M&eacute;diouni, Monastir</span><a href="#accueil">Retour en haut</a></div></footer>
-
+ </svg></header>
+<section class="blanc"><div class="wrap">
+ <h2>Quelques produits</h2>
+ <div class="grille"><article data-cat="cremes" data-q="pack louban gel nettoyant serum creme et masque au louban oliban cremes et masques باك اللبان كريمات وماسكات">
+ <a href="p/pack-louban.html"><img src="img/p/0052.jpg" alt="Pack Louban" width="800" height="1000" loading="lazy"><h3>Pack Louban</h3><span class="ar" lang="ar" dir="rtl">باك اللبان</span></a>
+ <span class="prix">55 dt</span>
+ <button class="btn2" type="button" data-ajout="pack-louban" aria-label="Ajouter au panier : Pack Louban">Ajouter</button>
+</article>
+<article data-cat="cheveux" data-q="duo avocat masque et serum masque a l avocat argile verte et vitamine e avec son serum cheveux a l avocat cheveux ماسك وسيروم الشعر بالافوكادو الشعر قناع">
+ <a href="p/duo-avocat-masque-et-serum.html"><img src="img/p/0027.jpg" alt="Duo Avocat, masque et sérum" width="800" height="1000" loading="lazy"><h3>Duo Avocat, masque et sérum</h3><span class="ar" lang="ar" dir="rtl">ماسك وسيروم الشعر بالأفوكادو</span></a>
+ <span class="prix">40 dt</span>
+ <button class="btn2" type="button" data-ajout="duo-avocat-masque-et-serum" aria-label="Ajouter au panier : Duo Avocat, masque et sérum">Ajouter</button>
+</article>
+<article data-cat="corps" data-q="pack musc tahara gel intime lait de corps brume et petit flacon parfume corps باك مسك الطهاره الجسم">
+ <a href="p/pack-musc-tahara.html"><img src="img/p/0024.jpg" alt="Pack Musc Tahara" width="800" height="1000" loading="lazy"><h3>Pack Musc Tahara</h3><span class="ar" lang="ar" dir="rtl">باك مسك الطهارة</span></a>
+ <span class="prix">40 dt</span>
+ <button class="btn2" type="button" data-ajout="pack-musc-tahara" aria-label="Ajouter au panier : Pack Musc Tahara">Ajouter</button>
+</article>
+<article data-cat="corps" data-q="gel douche gel douche souma avec pompe corps جل الاستحمام الجسم جال">
+ <a href="p/gel-douche.html"><img src="img/p/0022.jpg" alt="Gel douche" width="800" height="1000" loading="lazy"><h3>Gel douche</h3><span class="ar" lang="ar" dir="rtl">جل الاستحمام</span></a>
+ <span class="prix">10 dt <small>ou 15 dt les deux</small></span>
+ <button class="btn2" type="button" data-ajout="gel-douche" aria-label="Ajouter au panier : Gel douche">Ajouter</button>
+</article></div>
+ <p class="tout"><a class="btn" href="cheveux.html">Voir tous les produits</a></p>
+</div></section></main>
+<footer><div class="wrap"><span>© 2026 Souma Cosmétique Bio, Ksibet el Médiouni, Monastir</span><a href="contact.html">Contact</a></div></footer>
+<div id="info" role="status" aria-live="polite"></div>
+<script src="produits-data.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

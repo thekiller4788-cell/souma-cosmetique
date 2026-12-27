@@ -1,120 +1,79 @@
-// Catalogue Souma. Pour ajouter un produit : copier une ligne et mettre la photo dans img/p/.
-// [photo, nom, description, contenance, contenu, format]
-//   contenu : pour un lot, la liste de TOUS ses produits, [nom, détail] pour chacun
-//   format  : 'lot' (photo + liste côte à côte), 'wide' (photo large) ou rien
-const rayons = [
-  ['packs', 'Nos packs', [
-    ['louban', 'Pack Louban, soin du visage', 'Routine complète à l’oliban (louban), 4 produits :', '', [
-      ['1. Gel nettoyant', 'nettoie la peau en douceur'],
-      ['2. Sérum', 'hydrate la peau'],
-      ['3. Crème', 'nourrit et adoucit'],
-      ['4. Masque, offert', 'pour l’éclat du teint'],
-    ], 'lot'],
-    ['pack-sidr', 'Pack Sidr, cheveux gras', 'Pour cheveux gras et sujets à la chute, 3 produits :', '', [
-      ['1. Shampoing', 'eau de sidr, huile de sidr et huile de ricin'],
-      ['2. Sérum', 'vitamine E et glycérine'],
-      ['3. Masque, 250 g', 'huile de coco, argile verte et vitamine E'],
-    ], 'lot'],
-  ]],
-  ['cheveux', 'Cheveux', [
-    ['avocat', 'Duo Avocat, cheveux secs', '2 produits :', '', [
-      ['1. Masque, 250 g', 'huile de coco, argile verte et vitamine E'],
-      ['2. Sérum, 100 ml', 'vitamines E et B5'],
-    ], 'lot'],
-    ['anti-poux', 'Kit anti-poux', '3 pièces :', '', [
-      ['1. Shampoing anti-poux', ''],
-      ['2. Sérum anti-poux', ''],
-      ['3. Peigne fin', ''],
-    ], 'lot'],
-    ['aloe', 'Duo Aloe vera, cheveux rêches', '2 produits :', '', [
-      ['1. Masque', 'huile de coco, argile verte et vitamine E'],
-      ['2. Sérum', 'à l’aloe vera'],
-    ]],
-    ['gras', 'Shampoing cheveux gras', 'Vendu seul. Eau de sidr, huile de ricin, miel, grenade et clou de girofle.', '500 ml'],
-    ['secs', 'Shampoing cheveux secs', 'À l’eau de fleur d’oranger, riche en huiles naturelles.'],
-    ['ortie', 'Shampoing à l’ortie, cheveux abîmés', 'À l’eau d’ortie, riche en huiles naturelles. Pour cheveux cassants.'],
-  ]],
-  ['visage', 'Visage et maquillage', [
-    ['argile', 'Masque à l’argile', 'Pot de 250 ml. Composition :', '', [
-      ['Argile', ''],
-      ['Romarin', ''],
-      ['Vitamine E', ''],
-    ], 'lot'],
-    ['gloss', 'Gloss et baume à lèvres', '2 produits :', '', [
-      ['1. Gloss, 10 ml', 'teinté'],
-      ['2. Baume', 'hydratant, existe aussi à la lavande et au beurre de karité'],
-    ], 'lot'],
-    ['nettoyant', 'Gel nettoyant aloe vera', 'Aloe vera, eau de rose, banane et vitamines. Convient aux peaux sensibles.', '250 ml'],
-    ['demaquillant', 'Lait démaquillant', 'Eau de fleur d’oranger, huiles d’amande et d’olive. Tous types de peau.', '200 g'],
-    ['anticerne', 'Anticerne', 'Contour des yeux à l’huile de café, eau de rose, collagène et vitamines.'],
-    ['mascara', 'Mascara bio', 'Noir et volume.'],
-  ]],
-  ['corps', 'Corps, parfums et plus', [
-    ['douche', 'Gel douche', 'Trois versions au choix : jaune, verte ou rose.'],
-    ['massage', 'Gel de massage', 'Eau de menthe et de menthe pouliot, camphre.', '250 g'],
-    ['lunettes', 'Spray nettoyant lunettes', 'Pour nettoyer les lunettes et l’écran du téléphone.'],
-  ]],
-];
+const $ = id => document.getElementById(id), racine = document.body.dataset.r;
+const dt = n => String(n).replace('.', ',') + ' dt';
+const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
-const $ = id => document.getElementById(id);
-const choisis = new Set();
-
-$('rayons').innerHTML = rayons.map(([id, titre, produits]) => `
-  <section class="rayon" id="${id}">
-    <h3>${titre}</h3>
-    <div class="grille">
-      ${produits.map(([photo, nom, texte, taille, contenu, format]) => `
-        <article class="${format || ''}">
-          <img src="img/p/${photo}.jpg" alt="${nom} Souma" loading="lazy">
-          <h4>${nom}</h4>
-          <p>${texte}${taille ? ` <span>${taille}</span>` : ''}</p>
-          ${contenu ? `<ul>${contenu.map(([n, d]) => `<li><b>${n}</b>${d}</li>`).join('')}</ul>` : ''}
-          <button type="button" data-nom="${nom}" aria-pressed="false">Ajouter</button>
-        </article>`).join('')}
-      ${id === 'corps' ? `
-        <article class="parfums">
-          <h4>Nos parfums</h4>
-          <p>Souma propose aussi des parfums. Demandez-nous ceux qui sont disponibles.</p>
-          <button type="button" data-nom="Parfums (disponibilité)" aria-pressed="false">Ajouter</button>
-        </article>` : ''}
-    </div>
-  </section>`).join('');
-
-function rafraichir() {
-  document.querySelectorAll('[data-nom]').forEach(b => {
-    const oui = choisis.has(b.dataset.nom);
-    b.setAttribute('aria-pressed', oui);
-    b.textContent = oui ? 'Ajouté, retirer' : 'Ajouter';
-    b.setAttribute('aria-label', (oui ? 'Retirer ' : 'Ajouter ') + b.dataset.nom);
-  });
-  const n = choisis.size;
-  $('sel').innerHTML = n
-    ? '<ul>' + [...choisis].map(p => `<li>${p}<button type="button" data-retirer="${p}" aria-label="Retirer ${p}">Retirer</button></li>`).join('') + '</ul>'
-    : '<p>Aucun produit choisi. <a href="#produits">Voir les produits</a>, ou écrivez simplement votre message.</p>';
-  $('barre').hidden = !n;
-  $('barre').textContent = n + (n > 1 ? ' produits choisis' : ' produit choisi') + ' : commander';
+// Panier : { "produit|choix": quantite }, garde sur le telephone du client.
+let panier = {};
+function lire() {
+  let v = {};
+  try { v = JSON.parse(localStorage.getItem('panier')) || {}; } catch (e) { return; }
+  panier = {};
+  for (const [k, q] of Object.entries(v)) if (Object.hasOwn(PRODUITS, k.split('|')[0]) && q >= 1) panier[k] = Math.min(99, Math.floor(q));
 }
-
+function garder() { try { localStorage.setItem('panier', JSON.stringify(panier)); } catch (e) {} afficher(); }
+function total() {
+  const n = {};
+  for (const [k, q] of Object.entries(panier)) { const s = k.split('|')[0]; n[s] = (n[s] || 0) + q; }
+  return Object.entries(n).reduce((t, [s, q]) => { const x = PRODUITS[s]; return t + (x.d ? Math.floor(q / 2) * x.d + (q % 2) * x.p : q * x.p); }, 0);
+}
+const nom = k => { const [s, c] = k.split('|'); return PRODUITS[s].n + (c ? ' (' + c + ')' : ''); };
+function ligne(k) {
+  const x = PRODUITS[k.split('|')[0]], n = esc(nom(k)), e = esc(k);
+  return `<li><img src="img/p/${x.i}.jpg" alt="" width="80" height="100"><div><b>${n}</b><span>${dt(x.p)}${x.d ? ', ou ' + dt(x.d) + ' les deux' : ''}</span></div>
+  <div class="qte"><button type="button" data-k="${e}" data-d="-1" aria-label="Enlever un : ${n}">−</button><output>${panier[k]}</output><button type="button" data-k="${e}" data-d="1" aria-label="Ajouter un : ${n}">+</button></div></li>`;
+}
+function afficher() {
+  document.querySelectorAll('[data-nb]').forEach(e => e.textContent = Object.values(panier).reduce((a, b) => a + b, 0));
+  if (!$('panier')) return;
+  const l = Object.keys(panier);
+  $('f').hidden = !l.length;
+  $('total').textContent = dt(total());
+  $('panier').innerHTML = l.length ? '<ul>' + l.map(ligne).join('') + '</ul>' : '<p>Votre panier est vide.</p><p><a class="btn" href="index.html">Voir les produits</a></p>';
+}
+let minuteur;
+function ajouter(k, q) {
+  lire(); panier[k] = Math.min(99, (panier[k] || 0) + q); garder();
+  $('info').innerHTML = esc(nom(k)) + ` ajouté. <a href="${racine}panier.html">Voir le panier</a>`;
+  $('info').classList.add('ok');
+  clearTimeout(minuteur); minuteur = setTimeout(() => $('info').classList.remove('ok'), 4000);
+}
 document.addEventListener('click', e => {
-  const b = e.target.closest('[data-nom],[data-retirer]');
-  if (!b) return;
-  const nom = b.dataset.nom || b.dataset.retirer;
-  if (!choisis.delete(nom)) choisis.add(nom);
-  rafraichir();
+  const a = e.target.closest('[data-ajout]'), b = e.target.closest('[data-k]');
+  if (a) ajouter(a.dataset.ajout, 1);
+  if (b) {
+    const { k, d } = b.dataset;
+    lire(); panier[k] = Math.min(99, (panier[k] || 0) + Number(d)); if (panier[k] < 1) delete panier[k]; garder();
+    const r = [...document.querySelectorAll('[data-k]')].find(x => x.dataset.k === k && x.dataset.d === d); if (r) r.focus();
+  }
 });
-
-$('f').addEventListener('submit', e => {
+document.querySelectorAll('[data-fiche]').forEach(f => f.addEventListener('submit', e => {
   e.preventDefault();
-  const msg = $('msg').value.trim();
-  let t = 'Bonjour Souma !';
-  if (choisis.size) t += '\nJe voudrais commander :\n' + [...choisis].map(p => '- ' + p).join('\n');
-  if (msg) t += '\n' + msg;
-  if (!choisis.size && !msg) t += ' Je voudrais des informations sur vos produits.';
-  location.href = 'https://wa.me/' + new FormData($('f')).get('tel') + '?text=' + encodeURIComponent(t);
+  const d = new FormData(f), c = d.get('choix');
+  ajouter(f.dataset.fiche + (c ? '|' + c : ''), Math.max(1, Math.min(99, parseInt(d.get('qte'), 10) || 1)));
+}));
+
+// Recherche et rayons
+if ($('q')) {
+  const simple = t => t.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u065f\u0640]/g, '').toLowerCase().replace(/ة/g, 'ه').replace(/ى/g, 'ي').replace(/[^a-z0-9\u0621-\u064a]+/g, ' ').trim();
+  const filtrer = () => {
+    const m = simple($('q').value).split(' ').filter(Boolean).map(x => x.replace(/^ال(?=..)/, '').replace(/^([\u0621-\u064a]{3,})ه$/, '$1')), actif = m.length > 0; let n = 0;
+    document.querySelectorAll('#res article').forEach(a => { a.hidden = !m.every(x => a.dataset.q.includes(x)); if (!a.hidden) n++; });
+    $('rayons').hidden = actif; $('res').hidden = $('nb').hidden = !actif; $('vide').hidden = !actif || n > 0;
+    $('nb').textContent = n + (n > 1 ? ' produits' : ' produit');
+  };
+  $('q').addEventListener('input', filtrer);
+  addEventListener('pageshow', filtrer);
+}
+// Commande sur WhatsApp
+function commande() {
+  const m = $('msg').value.trim();
+  return 'Bonjour Souma !\nJe voudrais commander :\n' + Object.entries(panier).map(([k, q]) => `- ${q} x ${nom(k)}`).join('\n') + '\nTotal : ' + dt(total()) + (m ? '\n' + m : '');
+}
+if ($('f')) $('f').addEventListener('submit', e => {
+  e.preventDefault();
+  location.href = 'https://wa.me/' + new FormData($('f')).get('tel') + '?text=' + encodeURIComponent(commande());
 });
-
-// Le bouton flottant disparaît quand le formulaire est à l'écran.
-new IntersectionObserver(([x]) => $('barre').classList.toggle('cache', x.isIntersecting)).observe($('f'));
-
-$('y').textContent = new Date().getFullYear();
-rafraichir();
+addEventListener('pageshow', () => { lire(); afficher(); });
+addEventListener('storage', () => { lire(); afficher(); });
+// la categorie ouverte est visible dans la rangee, sur telephone
+document.querySelectorAll('.filtres [aria-current]').forEach(x => { const f = x.parentElement; f.scrollLeft = x.offsetLeft - f.offsetLeft - 20; });
