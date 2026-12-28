@@ -8,7 +8,7 @@ function lire() {
   let v = {};
   try { v = JSON.parse(localStorage.getItem('panier')) || {}; } catch (e) { return; }
   panier = {};
-  const anciens = { 'gloss-et-baume-a-levres|Gloss': 'gloss', 'gloss-et-baume-a-levres|Baume à lèvres': 'baume-a-levres' }; // paniers d'avant la separation
+  const anciens = { 'gloss-et-baume-a-levres|Gloss': 'gloss', 'gloss-et-baume-a-levres|Baume à lèvres': 'baume-a-levres', 'pack-musc-tahara': 'pack-musc-tahara|Framboise' }; // avant les trois senteurs, le pack etait le rose ; paniers d'avant la separation
   for (const [c, q] of Object.entries(v)) { const k = anciens[c] || c; if (Object.hasOwn(PRODUITS, k.split('|')[0]) && q >= 1) panier[k] = Math.min(99, (panier[k] || 0) + Math.floor(q)); }
 }
 function garder() { try { localStorage.setItem('panier', JSON.stringify(panier)); } catch (e) {} afficher(); }
@@ -20,8 +20,8 @@ function total() {
 }
 const nom = k => { const [s, c] = k.split('|'); return PRODUITS[s].n + (c ? ' (' + c + ')' : ''); };
 function ligne(k) {
-  const x = PRODUITS[k.split('|')[0]], n = esc(nom(k)), e = esc(k);
-  return `<li><img src="img/p/${x.i}.jpg" alt="" width="80" height="100"><div><b>${n}</b><span>${dt(x.p)}${x.d ? ', ou ' + dt(x.d) + ' les deux' : ''}</span></div>
+  const [s, c] = k.split('|'), x = PRODUITS[s], n = esc(nom(k)), e = esc(k);
+  return `<li><img src="img/p/${(x.c && x.c[c]) || x.i}.jpg" alt="" width="80" height="100"><div><b>${n}</b><span>${dt(x.p)}${x.d ? ', ou ' + dt(x.d) + ' les deux' : ''}</span></div>
   <div class="qte"><button type="button" data-k="${e}" data-d="-1" aria-label="Enlever un : ${n}">−</button><output>${panier[k]}</output><button type="button" data-k="${e}" data-d="1" aria-label="Ajouter un : ${n}">+</button></div></li>`;
 }
 function afficher() {
@@ -53,6 +53,11 @@ document.querySelectorAll('[data-fiche]').forEach(f => f.addEventListener('submi
   const d = new FormData(f), c = d.get('choix');
   ajouter(f.dataset.fiche + (c ? '|' + c : ''), Math.max(1, Math.min(99, parseInt(d.get('qte'), 10) || 1)));
 }));
+
+// la photo suit la senteur choisie
+const voirChoix = () => document.querySelectorAll('input[data-img]:checked').forEach(r => { const p = document.querySelector('.photo'); p.src = r.dataset.img; p.alt = document.querySelector('h1').textContent + ', ' + r.value; });
+document.addEventListener('change', e => { if (e.target.dataset.img) voirChoix(); });
+addEventListener('pageshow', voirChoix);
 
 // Recherche et rayons
 if ($('q')) {

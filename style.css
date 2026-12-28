@@ -90,7 +90,7 @@ input[type=search]{width:min(100%,520px)}input[type=number]{width:110px}
 .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:start}
 .photo{width:100%;height:auto;border-radius:28px 28px 28px 6px}
 .duo h1{font-size:clamp(32px,4vw,52px)}.duo .prix{font-size:28px;margin:16px 0 8px}.duo .prix small{font-size:17px}.taille{font-weight:600;margin-bottom:12px}
-.duo form{background:none;padding:26px 0 0;border-radius:0;justify-items:start;gap:14px}.duo fieldset{margin-bottom:8px}.duo .lab{margin:0}
+.duo form{background:none;padding:26px 0 0;border-radius:0;justify-items:start;gap:14px}.duo fieldset{margin-bottom:8px}.senteurs{row-gap:0}.senteurs fieldset{margin:16px 0 26px}.senteurs form{padding-top:20px}@media(min-width:821px){.senteurs{grid-template-rows:auto auto 1fr}.senteurs>*{grid-column:2}.senteurs .photo{grid-column:1;grid-row:1/4}.senteurs>div{grid-row:1}.senteurs fieldset{grid-row:2;margin:26px 0 0}.senteurs form{grid-row:3}}.duo .lab{margin:0}
 #panier ul{list-style:none;margin:0 0 30px;padding:0;max-width:760px}
 #panier li{display:grid;grid-template-columns:72px 1fr auto;gap:16px;align-items:center;padding:14px 0;border-bottom:1.5px solid #d5d8bb}
 #panier li img{width:72px;height:90px;object-fit:cover;border-radius:14px 14px 14px 4px}#panier li b{display:block;font-weight:600;line-height:1.3}#panier li span{font-size:15px;color:var(--bronze);font-weight:600}
