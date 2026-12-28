@@ -79,3 +79,10 @@ addEventListener('pageshow', () => { lire(); afficher(); });
 addEventListener('storage', () => { lire(); afficher(); });
 // la categorie ouverte est visible dans la rangee, sur telephone
 document.querySelectorAll('.filtres [aria-current]').forEach(x => { const f = x.parentElement; f.scrollLeft = x.offsetLeft - f.offsetLeft - 20; });
+// pages.dev n'envoie pas le son par morceaux, et Safari (iPhone) en a besoin : la, on charge le message vocal en entier quand il devient visible
+const sonEntier = (site, nav) => /\.pages\.dev$/.test(site) && /safari/i.test(nav) && !/chrome|chromium|android/i.test(nav);
+function chargerSon(a) { return fetch(a.src).then(r => r.ok ? r.blob() : Promise.reject()).then(b => { if (a.paused) a.src = URL.createObjectURL(b); }).catch(() => {}); }
+if (sonEntier(location.hostname, navigator.userAgent)) {
+  const vu = new IntersectionObserver(l => l.forEach(x => { if (x.isIntersecting) { vu.unobserve(x.target); chargerSon(x.target); } }), { rootMargin: '200px' });
+  document.querySelectorAll('.avis audio').forEach(a => vu.observe(a));
+}
